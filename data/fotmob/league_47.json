@@ -2,7 +2,7 @@
 "league_id": 47,
 "season": "2026/2027",
 "season_id": 36781,
-"fetched_at": "2026-11-28T09:28:57+00:00",
+"fetched_at": "2026-11-29T09:29:46+00:00",
 "matches": [
 {
 "id": 5795363,
@@ -2015,10 +2015,10 @@
 "shortName": "Coventry",
 "id": "8669"
 },
-"utc": "2026-11-28T15:00:00.000Z",
-"finished": false,
+"utc": "2026-11-28T15:00:00Z",
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "3 - 0"
 },
 {
 "id": 5795532,
@@ -2033,10 +2033,10 @@
 "shortName": "Brentford",
 "id": "9937"
 },
-"utc": "2026-11-28T15:00:00.000Z",
-"finished": false,
+"utc": "2026-11-28T15:00:00Z",
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "0 - 4"
 },
 {
 "id": 5795530,
@@ -2051,10 +2051,10 @@
 "shortName": "Aston Villa",
 "id": "10252"
 },
-"utc": "2026-11-28T17:30:00.000Z",
-"finished": false,
+"utc": "2026-11-28T17:30:00Z",
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "2 - 2"
 },
 {
 "id": 5795528,
@@ -2069,7 +2069,7 @@
 "shortName": "Liverpool",
 "id": "8650"
 },
-"utc": "2026-11-29T12:00:00Z",
+"utc": "2026-11-29T12:00:00.000Z",
 "finished": false,
 "cancelled": false,
 "score": null
@@ -2087,7 +2087,7 @@
 "shortName": "Newcastle",
 "id": "10261"
 },
-"utc": "2026-11-29T14:05:00Z",
+"utc": "2026-11-29T14:05:00.000Z",
 "finished": false,
 "cancelled": false,
 "score": null
@@ -2105,7 +2105,7 @@
 "shortName": "Hull",
 "id": "8667"
 },
-"utc": "2026-11-29T14:05:00Z",
+"utc": "2026-11-29T14:05:00.000Z",
 "finished": false,
 "cancelled": false,
 "score": null
@@ -2123,7 +2123,7 @@
 "shortName": "Bournemouth",
 "id": "8678"
 },
-"utc": "2026-11-29T14:05:00Z",
+"utc": "2026-11-29T14:05:00.000Z",
 "finished": false,
 "cancelled": false,
 "score": null
@@ -2141,7 +2141,7 @@
 "shortName": "Tottenham",
 "id": "8586"
 },
-"utc": "2026-11-29T14:05:00Z",
+"utc": "2026-11-29T14:05:00.000Z",
 "finished": false,
 "cancelled": false,
 "score": null
@@ -2159,7 +2159,7 @@
 "shortName": "Man City",
 "id": "8456"
 },
-"utc": "2026-11-29T16:30:00Z",
+"utc": "2026-11-29T16:30:00.000Z",
 "finished": false,
 "cancelled": false,
 "score": null
