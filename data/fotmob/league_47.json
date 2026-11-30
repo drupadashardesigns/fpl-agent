@@ -2,7 +2,7 @@
 "league_id": 47,
 "season": "2026/2027",
 "season_id": 36781,
-"fetched_at": "2026-11-29T09:29:46+00:00",
+"fetched_at": "2026-11-30T10:39:41+00:00",
 "matches": [
 {
 "id": 5795363,
@@ -2069,10 +2069,10 @@
 "shortName": "Liverpool",
 "id": "8650"
 },
-"utc": "2026-11-29T12:00:00.000Z",
-"finished": false,
+"utc": "2026-11-29T12:00:00Z",
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "1 - 1"
 },
 {
 "id": 5795526,
@@ -2087,10 +2087,10 @@
 "shortName": "Newcastle",
 "id": "10261"
 },
-"utc": "2026-11-29T14:05:00.000Z",
-"finished": false,
+"utc": "2026-11-29T14:05:00Z",
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "0 - 1"
 },
 {
 "id": 5795527,
@@ -2105,10 +2105,10 @@
 "shortName": "Hull",
 "id": "8667"
 },
-"utc": "2026-11-29T14:05:00.000Z",
-"finished": false,
+"utc": "2026-11-29T14:05:00Z",
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "2 - 3"
 },
 {
 "id": 5795529,
@@ -2123,10 +2123,10 @@
 "shortName": "Bournemouth",
 "id": "8678"
 },
-"utc": "2026-11-29T14:05:00.000Z",
-"finished": false,
+"utc": "2026-11-29T14:05:00Z",
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "1 - 2"
 },
 {
 "id": 5795534,
@@ -2141,10 +2141,10 @@
 "shortName": "Tottenham",
 "id": "8586"
 },
-"utc": "2026-11-29T14:05:00.000Z",
-"finished": false,
+"utc": "2026-11-29T14:05:00Z",
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "0 - 2"
 },
 {
 "id": 5795525,
@@ -2159,10 +2159,10 @@
 "shortName": "Man City",
 "id": "8456"
 },
-"utc": "2026-11-29T16:30:00.000Z",
-"finished": false,
+"utc": "2026-11-29T16:30:00Z",
+"finished": true,
 "cancelled": false,
-"score": null
+"score": "2 - 2"
 },
 {
 "id": 5795539,
