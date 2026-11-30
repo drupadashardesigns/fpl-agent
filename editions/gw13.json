@@ -1,0 +1,378 @@
+{
+ "gw": 13,
+ "edition": 4,
+ "deadline_utc": "2026-12-01T18:30:00Z",
+ "published_at": "2026-11-30T03:14:23Z",
+ "title": "Hill and Tavernier in, Haaland captain, the Free Hit waits.",
+ "status": {
+  "overall_rank": 115727,
+  "gap_top10k": 37,
+  "gap_top50k": 15,
+  "free_transfers": 2,
+  "bank": 1.2,
+  "chips_left": [
+   "freehit"
+  ]
+ },
+ "call": {
+  "transfers": [
+   {
+    "out": "Vuskovic",
+    "out_id": 504,
+    "in": "Hill",
+    "in_id": 60,
+    "why": "Vuskovic has an ankle injury (75% chance of playing) and the model expects 57 minutes a game; Hill projects 31.0 over GW13 to GW18 against 16.0."
+   },
+   {
+    "out": "Szoboszlai",
+    "out_id": 368,
+    "in": "Tavernier",
+    "in_id": 68,
+    "why": "Last week's move, still the biggest single gain: Tavernier projects 34.0 over GW13 to GW18 against 23.0 for Szoboszlai."
+   }
+  ],
+  "captain": "Haaland",
+  "captain_id": 411,
+  "vice": "Tavernier",
+  "vice_id": 68,
+  "lineup": {
+   "xi": [
+    "Suzuki",
+    "Van Hecke",
+    "Hill",
+    "Silva",
+    "Tavernier",
+    "Rogers",
+    "Palmer",
+    "Groß",
+    "Barry",
+    "Calvert-Lewin",
+    "Haaland"
+   ],
+   "bench": [
+    "Raya",
+    "De Cuyper",
+    "Calafiori",
+    "King"
+   ]
+  },
+  "chip": null,
+  "projected_gain": 17.8,
+  "horizon": [
+   13,
+   18
+  ],
+  "bank_after": 0.8
+ },
+ "headlines": [
+  {
+   "id": "h1",
+   "kicker": "The call",
+   "tone": "decision",
+   "title": "Hill and Tavernier in, using both free transfers",
+   "dek": "Vuskovic and Szoboszlai go out for Hill and Tavernier, which projects 17.8 points more than no move over GW13 to GW18, with no hit. Tavernier was last week's call and was not made, so this is the same move plus Hill. Tavernier is 83% of the way to a rise, so making the moves before 00:00 UK tonight keeps £0.1m.",
+   "read": "r1",
+   "evidence": {
+    "src": "v0 projections and the transfer planner, GW13 run",
+    "facts": [
+     {
+      "k": "The call, GW13 to GW18",
+      "v": "+17.8 pts, no hit"
+     },
+     {
+      "k": "Tavernier only, roll one",
+      "v": "+10.3"
+     },
+     {
+      "k": "Tavernier / Szoboszlai, 6 GWs",
+      "v": "34.0 / 23.0"
+     },
+     {
+      "k": "Hill / Vuskovic, 6 GWs",
+      "v": "31.0 / 16.0"
+     },
+     {
+      "k": "Best hit plan, add Muharemović",
+      "v": "+17.8 after the -4, no better"
+     },
+     {
+      "k": "Bank after",
+      "v": "£0.8m"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "Compare the plans in the planner"
+    }
+   }
+  },
+  {
+   "id": "h2",
+   "kicker": "Gameweek 12",
+   "tone": "review",
+   "title": "53 points, but the rank slips to 115,727",
+   "dek": "You scored 53 with Calvert-Lewin as captain (7, doubled to 14) and made no transfers. Your rank went from 110,661 to 115,727, 37 points off the top 10k. The call's eleven with Haaland captain would have scored 57, on provisional numbers.",
+   "read": "r2",
+   "evidence": {
+    "src": "FPL entry summary and the prediction log, GW12 provisional",
+    "facts": [
+     {
+      "k": "Your score",
+      "v": "53"
+     },
+     {
+      "k": "Rank after GW11 / after GW12",
+      "v": "110,661 / 115,727"
+     },
+     {
+      "k": "Captain Calvert-Lewin / Haaland",
+      "v": "7 / 9"
+     },
+     {
+      "k": "Last week's call, Tavernier for Szoboszlai",
+      "v": "10 for 10, net 0"
+     },
+     {
+      "k": "Bench: Raya, Barry, Palmer, King",
+      "v": "2 + 2 + 2 + 6 = 12"
+     }
+    ],
+    "action": {
+     "kind": "gw9",
+     "label": "Show all 15 players"
+    }
+   }
+  },
+  {
+   "id": "h3",
+   "kicker": "Captain",
+   "tone": "decision",
+   "title": "Haaland captain, in a near tie with Tavernier",
+   "dek": "The model's top pick is Tavernier at 5.8, at home to Brighton, with Haaland at 5.5 at home to Leeds. The gap is 0.35, well under our 1.5 point bar, and the model is known to compress Haaland's hauls, so he keeps the armband and Tavernier is vice.",
+   "read": null,
+   "evidence": {
+    "src": "GW13 projections, 600 sampled top 10k teams",
+    "facts": [
+     {
+      "k": "Projected GW13: Tavernier / Haaland / Van Hecke / Rogers",
+      "v": "5.8 / 5.5 / 5.2 / 5.0"
+     },
+     {
+      "k": "Chance of 10+: Tavernier / Haaland",
+      "v": "15% / 12%"
+     },
+     {
+      "k": "Chance of 2 or fewer: Tavernier / Haaland",
+      "v": "18% / 26%"
+     },
+     {
+      "k": "Top 10k captaincy, GW12",
+      "v": "Calvert-Lewin 39%, Jackson 15%, Haaland 6%"
+     },
+     {
+      "k": "Calvert-Lewin GW13",
+      "v": "away at Man City, 4.1"
+     }
+    ],
+    "action": {
+     "kind": "captain",
+     "label": "Compare captains in the planner"
+    }
+   }
+  },
+  {
+   "id": "h4",
+   "kicker": "Team news",
+   "tone": "injury",
+   "title": "Vuskovic's ankle moves Hill's swap off Calafiori",
+   "dek": "Last week's plan sold Calafiori for Hill this week. Vuskovic now has an ankle injury with a 75% chance of playing, and he played 43 minutes in GW12, so he is the better sale. Calafiori stays on the bench, where the model expects 71 minutes a game from him.",
+   "read": "r1",
+   "evidence": {
+    "src": "FPL news feed and v0 projections, 30 Nov",
+    "facts": [
+     {
+      "k": "Vuskovic",
+      "v": "ankle, 75% chance of playing"
+     },
+     {
+      "k": "Expected minutes: Vuskovic / Calafiori",
+      "v": "57 / 71"
+     },
+     {
+      "k": "Projected GW13 to GW18: Vuskovic / Calafiori",
+      "v": "16.0 / 21.0"
+     },
+     {
+      "k": "GW12 minutes: Vuskovic / Calafiori",
+      "v": "43 / 45"
+     },
+     {
+      "k": "Rest of the squad",
+      "v": "no news"
+     }
+    ],
+    "action": {
+     "kind": "team",
+     "label": "Open your squad"
+    }
+   }
+  },
+  {
+   "id": "h5",
+   "kicker": "Free Hit",
+   "tone": "chip",
+   "title": "GW14 tops the Free Hit curve, the plan still waits",
+   "dek": "GW14 now projects the biggest Free Hit gain, 9.1 points, with GW19 at 8.4 and GW18 at 7.8. A gap under a point is a tie for this model, and the call buys two of the Free Hit's own picks, so the plan to decide on 26 Dec does not change.",
+   "read": "r3",
+   "evidence": {
+    "src": "planner Free Hit curve, v0 projections, current squad",
+    "facts": [
+     {
+      "k": "Best projected weeks",
+      "v": "GW14 9.1, GW19 8.4, GW16 8.1"
+     },
+     {
+      "k": "This week, GW13",
+      "v": "6.1"
+     },
+     {
+      "k": "Festive deadlines",
+      "v": "26 Dec, 29 Dec, 1 Jan"
+     },
+     {
+      "k": "GW12 Free Hit eleven / call's eleven",
+      "v": "53 / 48, provisional"
+     }
+    ],
+    "action": {
+     "kind": "freehit",
+     "label": "Open the full Free Hit analysis"
+    }
+   }
+  }
+ ],
+ "reads": [
+  {
+   "id": "r1",
+   "title": "Why Vuskovic and Szoboszlai go now",
+   "body": "No transfers were made in GW12, so you have two free transfers and £1.2m in the bank. Tavernier for Szoboszlai was last week's call and it is still the biggest single move. Szoboszlai played 90 minutes and scored 10 in GW12, the same as Tavernier, but the model still expects about 73 minutes a game from him against 89 for Tavernier. Over GW13 to GW18 Tavernier projects 34.0 points and Szoboszlai 23.0.\n\nThe second transfer changes from last week's plan. That plan sold Calafiori for Hill. Since then Vuskovic has picked up an ankle injury, listed at a 75% chance of playing, and he lasted 43 minutes in GW12. The model expects 57 minutes a game from him and projects 16.0 points over the six weeks, five fewer than Calafiori. Hill for Vuskovic alone projects +7.8 against no move.\n\nTogether the two moves project +17.8 over GW13 to GW18, with no hit and £0.8m left. Hill and Tavernier join Silva, which makes three Bournemouth players, the most the rules allow. Bournemouth have won their last five and play Brighton and Hull at home in the next two weeks. That is a lot riding on one defence: the model gives Bournemouth a 24% clean sheet chance against Brighton.\n\nThe best hit plan adds Muharemović for Calafiori at -4 and projects the same +17.8, so it fails our rule that a hit must beat the best free plan by 2. Keeping one transfer back (Tavernier only) projects +10.3, 7.6 behind the call, for a second free transfer in GW14.\n\nTavernier is 83% of the way to a rise and Hill 41%. If both rise before you buy, the bank after the moves is £0.6m, so the call still fits. The model cannot see transfers made since the GW12 deadline, so check your squad before you confirm.",
+   "figure": {
+    "type": "bar",
+    "title": "Projected gain over GW13 to GW18, against no transfers",
+    "data": [
+     {
+      "label": "Roll both",
+      "value": 0
+     },
+     {
+      "label": "Tavernier only",
+      "value": 10.3
+     },
+     {
+      "label": "The call",
+      "value": 17.8,
+      "highlight": true
+     },
+     {
+      "label": "Add Muharemović, -4",
+      "value": 17.8
+     }
+    ]
+   },
+   "deep": "d1"
+  },
+  {
+   "id": "r2",
+   "title": "How GW12 went",
+   "body": "These are facts from FPL and the prediction log. GW12 is scored provisionally: FPL has not run its final check, and its history page still shows an older total, so the 53 here is summed from your picks and the live points.\n\nYou scored 53 and your rank moved from 110,661 to 115,727. You made no transfers and captained Calvert-Lewin, the top 10k's most popular captain at 39%, for 7 doubled to 14. Haaland scored 9, so the edition's captain would have added 2. Szoboszlai, whom the call sold, scored 10 in your midfield. Vuskovic played 43 minutes for 1 point and Calafiori 45 minutes for 0. Your bench scored 12.\n\nThe call did not move the needle: Tavernier for Szoboszlai was 10 for 10, net 0 against a projected +2.3 for that week. The call's eleven with Haaland captain would have scored 57, four more than you did. Skipping last week's hit for Hill was right, since it would have netted 0. The Free Hit eleven would have scored 53 against 48 for the call's eleven, 5 more, against a projected 3.7.\n\nThe model missed by 1.9 points a player on average across 369 players and was too low by 0.2 on balance. It gave hauls of 10 or more a 1.4% chance on average, and 4.7% of players hauled. That is the third week in a row the model has been too flat on hauls.",
+   "figure": null,
+   "deep": null
+  },
+  {
+   "id": "r3",
+   "title": "Why the Free Hit still waits",
+   "body": "Your first Free Hit expires at the GW19 deadline, 1 Jan 18:30 UK. Every gameweek before then has all ten fixtures, so the chip is about fixtures and rotation, not rescuing a blank.\n\nThe planner projects Free Hit gains of 4.7 to 9.1 points a week from GW13 to GW19. GW14 is now the tallest bar at 9.1, with GW19 at 8.4, GW16 at 8.1 and GW18 at 7.8. Those numbers are against your current squad. Hill and Tavernier are in most of the planner's Free Hit teams, so after the call every bar shrinks, and GW14's lead of 0.7 over GW19 is inside the one point this model cannot separate.\n\nThe festive run puts three deadlines in seven days (26 Dec, 29 Dec and 1 Jan), when rotation is hardest to call and the v0 model has no rotation model at all. So GW18 and GW19 remain the window, and the decision stays on 26 Dec, with real team news.",
+   "figure": {
+    "type": "bar",
+    "title": "Projected Free Hit gain by gameweek, current squad",
+    "data": [
+     {
+      "label": "GW13",
+      "value": 6.1
+     },
+     {
+      "label": "GW14",
+      "value": 9.1
+     },
+     {
+      "label": "GW16",
+      "value": 8.1
+     },
+     {
+      "label": "GW18",
+      "value": 7.8,
+      "highlight": true
+     },
+     {
+      "label": "GW19",
+      "value": 8.4
+     }
+    ]
+   },
+   "deep": "d2"
+  }
+ ],
+ "data_room": [
+  {
+   "id": "d1",
+   "title": "Two free transfers, weighed in full",
+   "body": "## Method\n\nThe planner scores a squad by the best eleven it can field each week from GW13 to GW18, with the captain counted twice, bench points at 10% and each later week weighted 8% less. A plan's gain is that score minus the score of making no transfers, minus 4 for each transfer beyond your two free ones. It searched every one and two transfer plan against the best projected players in each position, then extended the strongest with a third. Only legal squads count: three per club, within your £1.2m bank and your selling prices.\n\n## The numbers\n\n| Plan | Gain, 6 GWs | Hit | Bank after |\n|---|---|---|---|\n| Vuskovic, Szoboszlai → Hill, Tavernier (the call) | +17.8 | 0 | £0.8m |\n| Vuskovic, Szoboszlai, Calafiori → Hill, Tavernier, Muharemović | +17.8 | -4 | £1.3m |\n| Vuskovic, Palmer, King → Hill, Tavernier, Gibbs-White | +17.7 | -4 | £1.1m |\n| Vuskovic, Palmer → Hill, Tavernier | +17.5 | 0 | £3.6m |\n| Calafiori, Szoboszlai → Hill, Tavernier (last week's plan) | +17.4 | 0 | £1.2m |\n| Szoboszlai → Tavernier, roll one | +10.3 | 0 | £1.2m |\n| Roll both | 0 | 0 | £1.2m |\n\nGains are after any hit. Every plan in the top twelve includes Hill and Tavernier; they differ only in who leaves and whether a third player comes in.\n\n## The players, projected\n\n| Player | Exp. minutes | GW13 | GW13 to GW16 | GW13 to GW18 |\n|---|---|---|---|---|\n| Tavernier | 89 | 5.8 | 22.9 | 34.0 |\n| Hill | 90 | 4.9 | 21.2 | 31.0 |\n| Szoboszlai | 73 | 4.2 | 15.5 | 23.0 |\n| Calafiori | 71 | 3.2 | 14.0 | 21.0 |\n| Vuskovic | 57 | 2.3 | 10.9 | 16.0 |\n\n## Why not a hit\n\nOur rule takes a -4 only when it beats the best free plan by 2 or more over the horizon and clears 6 over four gameweeks. The best hit plan, adding Muharemović for Calafiori, projects -0.0 against the call after the hit, so it fails the first test outright.\n\n## Why not Palmer out\n\nSelling Palmer instead of Szoboszlai projects 0.3 less and leaves £3.6m in the bank. Palmer is in 40% of teams near your rank against 7% for Szoboszlai, so selling Szoboszlai also keeps you closer to the field. The extra bank does not buy anything the planner rates this week.\n\n## How confident we are\n\nFairly confident in Tavernier: most of his gain is minutes, 89 expected against 73, and he is in 73% of teams near your rank, so not owning him is a risk of its own. Less confident in Hill. Minutes are the model's weakest input and it leans toward defenders who earn defensive contribution points, which is part of Hill's lead. The Vuskovic sale rests on injury news, and a 75% chance can turn into a start. Three Bournemouth players also tie a lot of points to one clean sheet each week.",
+   "figures": []
+  },
+  {
+   "id": "d2",
+   "title": "When to play your first Free Hit",
+   "intro": "Your first Free Hit expires at the GW19 deadline (1 Jan, 18:30 UK). There are no blank gameweeks before then, so its value comes from fixtures and rotation.",
+   "bottom_line": "Still GW18 or GW19. Decide on 26 Dec, with real team news.",
+   "recommended": 18,
+   "fallback": 19,
+   "body": "## What moved this week\n\nGW14 is the tallest bar again at 9.1, ahead of GW19 at 8.4, GW16 at 8.1 and GW18 at 7.8. A week ago GW19 led at 8.8. The lead changes hands most weeks, which is why the decision waits.\n\n## Why not GW14\n\nGW14's lead over GW19 is 0.7, under the one point this model can tell apart. The curve is measured against your current squad, and the call brings in Hill and Tavernier, two of the Free Hit's most common picks, so every bar shrinks after the moves. Playing it in GW14 also leaves nothing for the festive run, when three deadlines fall in seven days.\n\n## Why GW18 first, still\n\nGW18 comes after the Boxing Day games, so you see who was rested, and it keeps GW19 as a fallback. Waiting for GW19 leaves no second chance before the chip expires. If GW19 still leads by more than a point on 26 Dec, play it there.\n\n## Last week, as a check\n\nIn GW12 the Free Hit eleven would have scored 53 against 48 for the call's eleven, 5 more, against a projected 3.7 (provisional). Over three weeks the real gaps have run from -6 to +20, far wider than the projected ones.\n\n## How this was worked out\n\nFor each gameweek, the planner builds the best eleven your £101.6m budget allows, keeping money back for a cheap bench, and compares it with the best eleven from your current squad. The captain counts double in both. Projections come from the v0 model.",
+   "confidence": "Not very, and that is why the call is to wait. Treat any gap under 1 point as a tie. Play it early only if three or more starters are out in the same week.",
+   "figures": [
+    {
+     "type": "bar",
+     "title": "Projected gain by gameweek",
+     "source": "free_hit_curve"
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "kind": "price",
+   "player_id": 68,
+   "text": "Tavernier is 83% of the way to a rise, likely within a night or two at 05:30 IST. You buy him in the call, so making the move before 00:00 UK tonight keeps £0.1m in the bank."
+  },
+  {
+   "kind": "price",
+   "player_id": 60,
+   "text": "Hill is 41% of the way to a rise. You buy him in the call; even if he and Tavernier both rise first, the moves still fit with £0.6m left."
+  },
+  {
+   "kind": "price",
+   "player_id": 40,
+   "text": "Rogers is 65% of the way to a fall. You keep him as a starter, so no action needed; a fall trims his selling price by about £0.1m."
+  },
+  {
+   "kind": "price",
+   "player_id": 8,
+   "text": "Calafiori is 55% of the way to a fall. He stays on your bench, so no action needed this week."
+  },
+  {
+   "kind": "injury",
+   "player_id": 504,
+   "text": "Vuskovic has an ankle injury, 75% chance of playing. You sell him in the call."
+  }
+ ],
+ "grading": null
+}

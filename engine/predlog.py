@@ -211,6 +211,13 @@ def fetch_actuals(gw: int, bs: dict, fixtures: list | None = None) -> dict | Non
     pk = fpl_api.picks(entry, gw) or {}
     trs = [t for t in (fpl_api.transfers(entry) or []) if t.get("event") == gw]
     hist = next((h for h in (fpl_api.history(entry) or {}).get("current", []) if h["event"] == gw), None)
+    pts = {e["id"]: e["stats"]["total_points"] for e in lv["elements"]}
+    hit = hist["event_transfers_cost"] if hist else (pk.get("entry_history") or {}).get("event_transfers_cost")
+    # entry history lags the live points for a day or more after full time, so until FPL's final
+    # check the score is summed from the picks' multipliers and the live points.
+    own = (sum(p["multiplier"] * pts.get(p["element"], 0) for p in pk.get("picks", [])) - (hit or 0)
+           if pk.get("picks") else None)
+    score = hist["points"] if hist and ev.get("data_checked") else (own if own is not None else (hist or {}).get("points"))
     doc = {
         "gw": gw, "fetched_at": _iso(_now()), "final": bool(ev.get("data_checked")),
         "average": ev.get("average_entry_score"), "highest": ev.get("highest_score"),
@@ -220,7 +227,7 @@ def fetch_actuals(gw: int, bs: dict, fixtures: list | None = None) -> dict | Non
                       for p in pk.get("picks", [])],
             "chip": pk.get("active_chip"),
             "transfers": [{"in": t["element_in"], "out": t["element_out"]} for t in trs],
-            "points": hist["points"] if hist else None, "hit": hist["event_transfers_cost"] if hist else None,
+            "points": score, "hit": hit,
             "rank": hist["overall_rank"] if hist else None,
         },
     }
@@ -421,8 +428,9 @@ def grade_text(r: dict) -> dict:
     f = r["followed"]
     if f["points"] is not None:
         hit = f" with a {f['hit']}-point hit" if f["hit"] else ""
-        lines.append(f"You scored {f['points']}{hit}, "
-                     f"against an average of {r['average']}; the call's eleven with its captain would have scored {r['team']['total']}.")
+        avg = f", against an average of {r['average']}" if r.get("final") and r.get("average") is not None else ""
+        lines.append(f"You scored {f['points']}{hit}{avg}; "
+                     f"the call's eleven with its captain would have scored {r['team']['total']}.")
     return {"summary": _short(r), "lines": lines}
 
 

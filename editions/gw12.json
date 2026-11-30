@@ -345,5 +345,178 @@
    "text": "Raya has a shoulder injury, 50% chance of playing. He is your bench keeper behind Suzuki, so the call does not change."
   }
  ],
- "grading": null
+ "grading": {
+  "gw": 12,
+  "scored_at": "2026-11-30T03:14:34+00:00",
+  "final": false,
+  "summary": "Call 0 against +2.3 projected, captain Haaland 9, model off by 1.9 a player.",
+  "lines": [
+   "The call netted 0 points over GW12 against +2.3 projected (Tavernier 10 for Szoboszlai 10). It beat 0 of 2 alternatives and tied 2.",
+   "Captain Haaland scored 9, 2nd of 7 candidates; Tavernier was best with 10. The edition overrode the model's pick, Groß, who scored 2.",
+   "The hit option (Add Hill for -4) would have netted 0 against 0 for the best free plan, so skipping it was right.",
+   "Holding the Free Hit: its eleven scored 53 against 48 for the call's eleven (+5, projected +3.7), so waiting cost 5 points this week.",
+   "Projections missed by 1.9 points a player on average across 369 players (too low by 0.2 on balance).",
+   "You scored 53; the call's eleven with its captain would have scored 57."
+  ],
+  "call": {
+   "actual": 0,
+   "projected": 2.3,
+   "gws": [
+    12
+   ],
+   "horizon": [
+    12,
+    17
+   ],
+   "beat": 0,
+   "tied": 2,
+   "of": 2,
+   "transfers": [
+    {
+     "out": 368,
+     "in": 68,
+     "out_name": "Szoboszlai",
+     "in_name": "Tavernier",
+     "out_pts": 10,
+     "in_pts": 10
+    }
+   ]
+  },
+  "captain": {
+   "pick": 411,
+   "name": "Haaland",
+   "actual": 9,
+   "mins": 90,
+   "projected": 4.43,
+   "best": 68,
+   "best_actual": 10,
+   "beat": 5,
+   "tied": 0,
+   "of": 6,
+   "model_pick": 124,
+   "model_actual": 2,
+   "template": 411,
+   "template_actual": 9,
+   "override": true
+  },
+  "captain_candidates": [
+   {
+    "id": 411,
+    "name": "Haaland",
+    "projected": 4.43,
+    "actual": 9,
+    "mins": 90
+   },
+   {
+    "id": 124,
+    "name": "Groß",
+    "projected": 5.35,
+    "actual": 2,
+    "mins": 90
+   },
+   {
+    "id": 115,
+    "name": "De Cuyper",
+    "projected": 5.32,
+    "actual": 2,
+    "mins": 90
+   },
+   {
+    "id": 68,
+    "name": "Tavernier",
+    "projected": 5.23,
+    "actual": 10,
+    "mins": 90
+   },
+   {
+    "id": 504,
+    "name": "Vuskovic",
+    "projected": 5.02,
+    "actual": 1,
+    "mins": 43
+   },
+   {
+    "id": 566,
+    "name": "Silva",
+    "projected": 4.79,
+    "actual": 4,
+    "mins": 90
+   },
+   {
+    "id": 346,
+    "name": "Calvert-Lewin",
+    "projected": 4.79,
+    "actual": 7,
+    "mins": 76
+   }
+  ],
+  "hits": [
+   {
+    "id": "hit",
+    "name": "Add Hill for -4",
+    "hits": 4,
+    "actual": 0,
+    "best_free": 0,
+    "best_free_name": "The call",
+    "paid": false,
+    "advised": false
+   }
+  ],
+  "free_hit": {
+   "played": false,
+   "advice": "Still GW18 or GW19. Decide on 26 Dec, with real team news.",
+   "recommended_gw": 18,
+   "fh_actual": 53,
+   "xi_actual": 48,
+   "gain_actual": 5,
+   "gain_projected": 3.7
+  },
+  "team": {
+   "xi_actual": 48,
+   "captain_bonus": 9,
+   "total": 57,
+   "projected": 56.1
+  },
+  "followed": {
+   "transfers_made": [],
+   "transfers_matched": 0,
+   "transfers_recommended": 1,
+   "captain": 346,
+   "captain_name": "Calvert-Lewin",
+   "captain_followed": false,
+   "chip": null,
+   "points": 53,
+   "hit": 0,
+   "rank": 117206
+  },
+  "model": {
+   "all": {
+    "n": 369,
+    "mae": 1.93,
+    "bias": -0.16,
+    "rmse": 2.92,
+    "projected": 2.23,
+    "actual": 2.39,
+    "mins_mae": 21.6
+   },
+   "regulars": {
+    "n": 159,
+    "mae": 2.5,
+    "bias": 0.23,
+    "rmse": 3.16,
+    "projected": 3.56,
+    "actual": 3.33,
+    "mins_mae": 15.0
+   },
+   "calibration": {
+    "n": 344,
+    "haul_projected": 1.4,
+    "haul_actual": 4.7,
+    "blank_projected": 70.0,
+    "blank_actual": 69.5,
+    "brier_haul": 0.045,
+    "brier_blank": 0.195
+   }
+  }
+ }
 }
