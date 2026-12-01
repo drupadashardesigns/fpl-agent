@@ -347,8 +347,8 @@
  ],
  "grading": {
   "gw": 12,
-  "scored_at": "2026-11-30T10:40:43+00:00",
-  "final": false,
+  "scored_at": "2026-12-01T18:08:22+00:00",
+  "final": true,
   "summary": "Call 0 against +2.3 projected, captain Haaland 9, model off by 1.9 a player.",
   "lines": [
    "The call netted 0 points over GW12 against +2.3 projected (Tavernier 10 for Szoboszlai 10). It beat 0 of 2 alternatives and tied 2.",
@@ -356,7 +356,7 @@
    "The hit option (Add Hill for -4) would have netted 0 against 0 for the best free plan, so skipping it was right.",
    "Holding the Free Hit: its eleven scored 53 against 48 for the call's eleven (+5, projected +3.7), so waiting cost 5 points this week.",
    "Projections missed by 1.9 points a player on average across 369 players (too low by 0.2 on balance).",
-   "You scored 53; the call's eleven with its captain would have scored 57."
+   "You scored 53, against an average of 46; the call's eleven with its captain would have scored 57."
   ],
   "call": {
    "actual": 0,
@@ -487,7 +487,7 @@
    "chip": null,
    "points": 53,
    "hit": 0,
-   "rank": 117206
+   "rank": 117277
   },
   "model": {
    "all": {
