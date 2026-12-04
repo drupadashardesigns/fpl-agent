@@ -347,29 +347,30 @@
  ],
  "grading": {
   "gw": 12,
-  "scored_at": "2026-12-02T23:24:30+00:00",
+  "scored_at": "2026-12-04T02:34:31+00:00",
   "final": true,
-  "summary": "Call 0 against +2.3 projected, captain Haaland 9, model off by 1.9 a player.",
+  "summary": "Call -1 against +4.8 projected, captain Haaland 9, model off by 1.9 a player.",
   "lines": [
-   "The call netted 0 points over GW12 against +2.3 projected (Tavernier 10 for Szoboszlai 10). It beat 0 of 2 alternatives and tied 2.",
+   "The call netted -1 points over GW12 to GW13 against +4.8 projected (Tavernier 11 for Szoboszlai 12). It beat 0 of 2 alternatives.",
    "Captain Haaland scored 9, 2nd of 7 candidates; Tavernier was best with 10. The edition overrode the model's pick, Groß, who scored 2.",
-   "The hit option (Add Hill for -4) would have netted 0 against 0 for the best free plan, so skipping it was right.",
+   "The hit option (Add Hill for -4) would have netted +7 against 0 for the best free plan, so skipping it cost points.",
    "Holding the Free Hit: its eleven scored 53 against 48 for the call's eleven (+5, projected +3.7), so waiting cost 5 points this week.",
    "Projections missed by 1.9 points a player on average across 369 players (too low by 0.2 on balance).",
    "You scored 53, against an average of 46; the call's eleven with its captain would have scored 57."
   ],
   "call": {
-   "actual": 0,
-   "projected": 2.3,
+   "actual": -1,
+   "projected": 4.8,
    "gws": [
-    12
+    12,
+    13
    ],
    "horizon": [
     12,
     17
    ],
    "beat": 0,
-   "tied": 2,
+   "tied": 0,
    "of": 2,
    "transfers": [
     {
@@ -377,8 +378,8 @@
      "in": 68,
      "out_name": "Szoboszlai",
      "in_name": "Tavernier",
-     "out_pts": 10,
-     "in_pts": 10
+     "out_pts": 12,
+     "in_pts": 11
     }
    ]
   },
@@ -455,10 +456,10 @@
     "id": "hit",
     "name": "Add Hill for -4",
     "hits": 4,
-    "actual": 0,
+    "actual": 7,
     "best_free": 0,
-    "best_free_name": "The call",
-    "paid": false,
+    "best_free_name": "Roll",
+    "paid": true,
     "advised": false
    }
   ],

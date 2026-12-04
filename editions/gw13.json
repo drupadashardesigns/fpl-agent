@@ -374,5 +374,193 @@
    "text": "Vuskovic has an ankle injury, 75% chance of playing. You sell him in the call."
   }
  ],
- "grading": null
+ "grading": {
+  "gw": 13,
+  "scored_at": "2026-12-04T02:34:31+00:00",
+  "final": false,
+  "summary": "Call +2 against +4.2 projected, captain Haaland 8, model off by 1.8 a player.",
+  "lines": [
+   "The call netted +2 points over GW13 against +4.2 projected (Hill 8 for Vuskovic 5, Tavernier 1 for Szoboszlai 2). It beat 3 of 3 alternatives.",
+   "Captain Haaland scored 8, 2nd of 7 candidates; Silva was best with 9. The edition overrode the model's pick, Tavernier, who scored 1.",
+   "The hit option (Add Muharemović for -4) would have netted -1 against +2 for the best free plan, so skipping it was right.",
+   "Holding the Free Hit: its eleven scored 60 against 42 for the call's eleven (+18, projected +2.8), so waiting cost 18 points this week.",
+   "Projections missed by 1.8 points a player on average across 366 players (too low by 0.2 on balance).",
+   "You scored 47; the call's eleven with its captain would have scored 50."
+  ],
+  "call": {
+   "actual": 2,
+   "projected": 4.2,
+   "gws": [
+    13
+   ],
+   "horizon": [
+    13,
+    18
+   ],
+   "beat": 3,
+   "tied": 0,
+   "of": 3,
+   "transfers": [
+    {
+     "out": 504,
+     "in": 60,
+     "out_name": "Vuskovic",
+     "in_name": "Hill",
+     "out_pts": 5,
+     "in_pts": 8
+    },
+    {
+     "out": 368,
+     "in": 68,
+     "out_name": "Szoboszlai",
+     "in_name": "Tavernier",
+     "out_pts": 2,
+     "in_pts": 1
+    }
+   ]
+  },
+  "captain": {
+   "pick": 411,
+   "name": "Haaland",
+   "actual": 8,
+   "mins": 90,
+   "projected": 5.45,
+   "best": 566,
+   "best_actual": 9,
+   "beat": 4,
+   "tied": 1,
+   "of": 6,
+   "model_pick": 68,
+   "model_actual": 1,
+   "template": 346,
+   "template_actual": 2,
+   "override": true
+  },
+  "captain_candidates": [
+   {
+    "id": 411,
+    "name": "Haaland",
+    "projected": 5.45,
+    "actual": 8,
+    "mins": 90
+   },
+   {
+    "id": 68,
+    "name": "Tavernier",
+    "projected": 5.8,
+    "actual": 1,
+    "mins": 28
+   },
+   {
+    "id": 346,
+    "name": "Calvert-Lewin",
+    "projected": 4.06,
+    "actual": 2,
+    "mins": 90
+   },
+   {
+    "id": 112,
+    "name": "Van Hecke",
+    "projected": 5.22,
+    "actual": 0,
+    "mins": 45
+   },
+   {
+    "id": 40,
+    "name": "Rogers",
+    "projected": 4.98,
+    "actual": 2,
+    "mins": 90
+   },
+   {
+    "id": 60,
+    "name": "Hill",
+    "projected": 4.9,
+    "actual": 8,
+    "mins": 90
+   },
+   {
+    "id": 566,
+    "name": "Silva",
+    "projected": 4.81,
+    "actual": 9,
+    "mins": 90
+   }
+  ],
+  "hits": [
+   {
+    "id": "hit",
+    "name": "Add Muharemović for -4",
+    "hits": 4,
+    "actual": -1,
+    "best_free": 2,
+    "best_free_name": "The call",
+    "paid": false,
+    "advised": false
+   }
+  ],
+  "free_hit": {
+   "played": false,
+   "advice": "Still GW18 or GW19. Decide on 26 Dec, with real team news.",
+   "recommended_gw": 18,
+   "fh_actual": 60,
+   "xi_actual": 42,
+   "gain_actual": 18,
+   "gain_projected": 2.8
+  },
+  "team": {
+   "xi_actual": 42,
+   "captain_bonus": 8,
+   "total": 50,
+   "projected": 58.0
+  },
+  "followed": {
+   "transfers_made": [
+    {
+     "out": 8,
+     "in": 356,
+     "out_name": "Calafiori",
+     "in_name": "Virgil"
+    }
+   ],
+   "transfers_matched": 0,
+   "transfers_recommended": 2,
+   "captain": 411,
+   "captain_name": "Haaland",
+   "captain_followed": true,
+   "chip": null,
+   "points": 47,
+   "hit": 0,
+   "rank": 126829
+  },
+  "model": {
+   "all": {
+    "n": 366,
+    "mae": 1.8,
+    "bias": -0.22,
+    "rmse": 2.56,
+    "projected": 2.26,
+    "actual": 2.47,
+    "mins_mae": 22.7
+   },
+   "regulars": {
+    "n": 160,
+    "mae": 2.13,
+    "bias": 0.41,
+    "rmse": 2.65,
+    "projected": 3.55,
+    "actual": 3.14,
+    "mins_mae": 16.6
+   },
+   "calibration": {
+    "n": 348,
+    "haul_projected": 1.4,
+    "haul_actual": 2.9,
+    "blank_projected": 70.0,
+    "blank_actual": 65.2,
+    "brier_haul": 0.028,
+    "brier_blank": 0.227
+   }
+  }
+ }
 }

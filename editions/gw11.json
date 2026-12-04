@@ -390,30 +390,31 @@
  ],
  "grading": {
   "gw": 11,
-  "scored_at": "2026-12-02T23:24:30+00:00",
+  "scored_at": "2026-12-04T02:34:31+00:00",
   "final": true,
-  "summary": "Call 0 against +8.7 projected, captain Haaland 2, model off by 2.0 a player.",
+  "summary": "Call +1 against +13.3 projected, captain Haaland 2, model off by 2.0 a player.",
   "lines": [
-   "The call netted 0 points over GW11 to GW12 against +8.7 projected (Gabriel 2 for Calafiori 1, Tavernier 18 for Szoboszlai 19). It beat 1 of 4 alternatives and tied 1.",
+   "The call netted +1 points over GW11 to GW13 against +13.3 projected (Gabriel 4 for Calafiori 1, Tavernier 19 for Szoboszlai 21). It beat 2 of 4 alternatives.",
    "Captain Haaland scored 2, 4th of 6 candidates; Tavernier was best with 8.",
-   "The hit option (Add Hill, Mbeumo for -4) would have netted +6 against +16 for the best free plan, so skipping it was right.",
+   "The hit option (Add Hill, Mbeumo for -4) would have netted +15 against +23 for the best free plan, so skipping it was right.",
    "Holding the Free Hit: its eleven scored 59 against 39 for the call's eleven (+20, projected +2.4), so waiting cost 20 points this week.",
    "Projections missed by 2.0 points a player on average across 374 players (too low by 0.3 on balance).",
    "You scored 33, against an average of 35; the call's eleven with its captain would have scored 41."
   ],
   "call": {
-   "actual": 0,
-   "projected": 8.7,
+   "actual": 1,
+   "projected": 13.3,
    "gws": [
     11,
-    12
+    12,
+    13
    ],
    "horizon": [
     11,
     16
    ],
-   "beat": 1,
-   "tied": 1,
+   "beat": 2,
+   "tied": 0,
    "of": 4,
    "transfers": [
     {
@@ -422,15 +423,15 @@
      "out_name": "Calafiori",
      "in_name": "Gabriel",
      "out_pts": 1,
-     "in_pts": 2
+     "in_pts": 4
     },
     {
      "out": 368,
      "in": 68,
      "out_name": "Szoboszlai",
      "in_name": "Tavernier",
-     "out_pts": 19,
-     "in_pts": 18
+     "out_pts": 21,
+     "in_pts": 19
     }
    ]
   },
@@ -500,8 +501,8 @@
     "id": "hit",
     "name": "Add Hill, Mbeumo for -4",
     "hits": 4,
-    "actual": 6,
-    "best_free": 16,
+    "actual": 15,
+    "best_free": 23,
     "best_free_name": "Hill instead of Gabriel",
     "paid": false,
     "advised": false
