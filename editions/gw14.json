@@ -1,0 +1,427 @@
+{
+ "gw": 14,
+ "edition": 5,
+ "deadline_utc": "2026-12-05T11:00:00Z",
+ "published_at": "2026-12-04T03:14:05Z",
+ "title": "Gibbs-White and Hill in, Haaland captain, the Free Hit waits.",
+ "status": {
+  "overall_rank": 126829,
+  "gap_top10k": 41,
+  "gap_top50k": 17,
+  "free_transfers": 2,
+  "bank": 0.4,
+  "chips_left": [
+   "freehit"
+  ]
+ },
+ "call": {
+  "transfers": [
+   {
+    "out": "Palmer",
+    "out_id": 154,
+    "in": "Gibbs-White",
+    "in_id": 480,
+    "why": "Palmer has scored 2 points in each of his last four games despite playing 90 minutes in all of them; Gibbs-White projects 30.3 over GW14 to GW19 against 23.0."
+   },
+   {
+    "out": "Vuskovic",
+    "out_id": 504,
+    "in": "Hill",
+    "in_id": 60,
+    "why": "Hill projects 31.8 over GW14 to GW19 against 23.6 for Vuskovic, with 90 expected minutes a game against 78."
+   }
+  ],
+  "captain": "Haaland",
+  "captain_id": 411,
+  "vice": "Hill",
+  "vice_id": 60,
+  "lineup": {
+   "xi": [
+    "Raya",
+    "Hill",
+    "Silva",
+    "Virgil",
+    "Gibbs-White",
+    "Groß",
+    "Szoboszlai",
+    "Rogers",
+    "Haaland",
+    "Calvert-Lewin",
+    "Barry"
+   ],
+   "bench": [
+    "Suzuki",
+    "Van Hecke",
+    "De Cuyper",
+    "King"
+   ]
+  },
+  "chip": null,
+  "projected_gain": 11.0,
+  "horizon": [
+   14,
+   19
+  ],
+  "bank_after": 1.6
+ },
+ "headlines": [
+  {
+   "id": "h1",
+   "kicker": "The call",
+   "tone": "decision",
+   "title": "Gibbs-White and Hill in, using both free transfers",
+   "dek": "Palmer and Vuskovic go out for Gibbs-White and Hill, which projects 11.0 points more than no move over GW14 to GW19, with no hit and £1.6m left. Hill was in last week's call and scored 8 in GW13. No price change is likely before the deadline, so there is no rush tonight.",
+   "read": "r1",
+   "evidence": {
+    "src": "v0 projections and the transfer planner, GW14 run",
+    "facts": [
+     {
+      "k": "The call, GW14 to GW19",
+      "v": "+11.0 pts, no hit"
+     },
+     {
+      "k": "Gibbs-White / Palmer, 6 GWs",
+      "v": "30.3 / 23.0"
+     },
+     {
+      "k": "Hill / Vuskovic, 6 GWs",
+      "v": "31.8 / 23.6"
+     },
+     {
+      "k": "Model's top plan, Van Hecke out instead",
+      "v": "+11.3"
+     },
+     {
+      "k": "Best hit plan, add Muharemović",
+      "v": "+10.7 after the -4"
+     },
+     {
+      "k": "Bank after",
+      "v": "£1.6m"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "Compare the plans in the planner"
+    }
+   }
+  },
+  {
+   "id": "h2",
+   "kicker": "Gameweek 13",
+   "tone": "review",
+   "title": "47 points, 8 above average, rank down to 126,829",
+   "dek": "You scored 47 against an average of 39, with Haaland captain for 8, doubled to 16. Your rank moved from 117,277 to 126,829, 41 points off the top 10k. The call's eleven would have scored 50, and Hill, the call's pick, scored 8.",
+   "read": "r2",
+   "evidence": {
+    "src": "FPL entry history and the prediction log, GW13 provisional",
+    "facts": [
+     {
+      "k": "Your score / average",
+      "v": "47 / 39"
+     },
+     {
+      "k": "Rank after GW12 / after GW13",
+      "v": "117,277 / 126,829"
+     },
+     {
+      "k": "Captain Haaland",
+      "v": "8, doubled to 16"
+     },
+     {
+      "k": "Your move, Calafiori for Virgil",
+      "v": "Virgil 2"
+     },
+     {
+      "k": "The call, Hill and Tavernier in",
+      "v": "+2 net, not made"
+     },
+     {
+      "k": "Bench",
+      "v": "12"
+     }
+    ],
+    "action": {
+     "kind": "gw9",
+     "label": "Show all 15 players"
+    }
+   }
+  },
+  {
+   "id": "h3",
+   "kicker": "Captain",
+   "tone": "decision",
+   "title": "Haaland captain, though Hill and Silva project higher",
+   "dek": "The model's top picks are Hill at 5.8 and Silva at 5.8, both at home to Hull, with Haaland at 5.5 away at Brentford. The gap is 0.35, well under our 1.5 point bar, 76% of the top 10k captained Haaland last week, and the model is known to compress his hauls, so he keeps the armband. Hill is vice.",
+   "read": null,
+   "evidence": {
+    "src": "GW14 projections, 600 sampled top 10k teams",
+    "facts": [
+     {
+      "k": "Projected GW14: Hill / Silva / Haaland / Calvert-Lewin",
+      "v": "5.8 / 5.8 / 5.5 / 5.3"
+     },
+     {
+      "k": "Chance of 10+: Haaland / Silva / Hill",
+      "v": "12% / 12% / 9%"
+     },
+     {
+      "k": "Chance of 2 or fewer: Haaland / Silva / Hill",
+      "v": "25% / 13% / 8%"
+     },
+     {
+      "k": "Top 10k captaincy, GW13",
+      "v": "Haaland 76%, Wirtz 10%, Isak 4%"
+     },
+     {
+      "k": "Haaland in GW13",
+      "v": "8 points, 90 minutes"
+     }
+    ],
+    "action": {
+     "kind": "captain",
+     "label": "Compare captains in the planner"
+    }
+   }
+  },
+  {
+   "id": "h4",
+   "kicker": "Form",
+   "tone": "fixtures",
+   "title": "Palmer: four 2-point games, Liverpool and City next",
+   "dek": "Palmer played 90 minutes in each of GW10 to GW13 and scored 2 points every time. Chelsea are ninth and face Liverpool at home and Man City away next. Gibbs-White has 7.2 expected goal involvements this season against 4.4 for Palmer, in fewer minutes.",
+   "read": "r1",
+   "evidence": {
+    "src": "FPL player history and v0 projections, 4 Dec",
+    "facts": [
+     {
+      "k": "Palmer, GW10 to GW13",
+      "v": "2, 2, 2, 2 points, 90 minutes each"
+     },
+     {
+      "k": "Season xGI: Gibbs-White / Palmer",
+      "v": "7.22 in 1,080 min / 4.42 in 1,148 min"
+     },
+     {
+      "k": "Gibbs-White, GW10 to GW13",
+      "v": "5, 2, 13, 8 points"
+     },
+     {
+      "k": "Palmer's next two",
+      "v": "LIV home, MCI away"
+     },
+     {
+      "k": "Gibbs-White's next two",
+      "v": "BHA home, SUN away"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "Open the transfer planner"
+    }
+   }
+  },
+  {
+   "id": "h5",
+   "kicker": "Template",
+   "tone": "template",
+   "title": "Van Hecke stays because the field owns him",
+   "dek": "The model's top plan sells Van Hecke rather than Vuskovic, but only by 0.3 points over six gameweeks. Van Hecke is in 65% of teams near your rank and 79% of the top 10k, against 21% and 26% for Vuskovic. Under our template rule a gap under 2 points is not worth the risk, so Vuskovic goes.",
+   "read": "r1",
+   "evidence": {
+    "src": "v0 projections, 600 teams near your rank, 600 top 10k teams",
+    "facts": [
+     {
+      "k": "Owned near your rank: Van Hecke / Vuskovic",
+      "v": "65% / 21%"
+     },
+     {
+      "k": "Owned in the top 10k: Van Hecke / Vuskovic",
+      "v": "79% / 26%"
+     },
+     {
+      "k": "Projected GW14 to GW19: Van Hecke / Vuskovic",
+      "v": "23.1 / 23.6"
+     },
+     {
+      "k": "Plan gain: sell Van Hecke / sell Vuskovic",
+      "v": "+11.3 / +11.0"
+     },
+     {
+      "k": "Template rule",
+      "v": "60%+ owned, gap under 2 over 6 GWs"
+     }
+    ],
+    "action": {
+     "kind": "players-own",
+     "label": "See ownership near your rank"
+    }
+   }
+  },
+  {
+   "id": "h6",
+   "kicker": "Free Hit",
+   "tone": "chip",
+   "title": "After the call, no Free Hit week stands out",
+   "dek": "Against your current squad GW14 projects the biggest Free Hit gain, 7.7 points. After the call buys two of its picks, every week from GW14 to GW19 projects between 2.9 and 4.6, all within the model's margin, so the plan to decide on 26 Dec stands.",
+   "read": "r3",
+   "evidence": {
+    "src": "planner Free Hit curve, v0 projections, squad before and after the call",
+    "facts": [
+     {
+      "k": "Before the call: GW14 / GW18 / GW19",
+      "v": "7.7 / 6.0 / 5.9"
+     },
+     {
+      "k": "After the call: GW14 / GW18 / GW19",
+      "v": "4.6 / 4.1 / 3.5"
+     },
+     {
+      "k": "GW13 Free Hit eleven / call's eleven",
+      "v": "60 / 42, provisional"
+     },
+     {
+      "k": "Festive deadlines",
+      "v": "26 Dec, 29 Dec, 1 Jan"
+     }
+    ],
+    "action": {
+     "kind": "freehit",
+     "label": "Open the full Free Hit analysis"
+    }
+   }
+  }
+ ],
+ "reads": [
+  {
+   "id": "r1",
+   "title": "Why Palmer and Vuskovic go now",
+   "body": "You made one transfer in GW13, Calafiori for Virgil, so you have two free transfers and £0.4m in the bank.\n\nPalmer is the bigger sale. These are facts: he played 90 minutes in each of GW10 to GW13 and scored 2 points in every one. He has 4.42 expected goal involvements (FPL's xGI) in 1,148 minutes this season. Gibbs-White has 7.22 in 1,080 minutes and scored 13 and 8 in the last two weeks. The projection follows: over GW14 to GW19 Gibbs-White projects 30.3 points and Palmer 23.0. Palmer's next two are Liverpool at home and Man City away; Gibbs-White's are Brighton at home and Sunderland away.\n\nHill was in last week's call and scored 8 in GW13. He projects 31.8 over the six weeks, with 90 expected minutes a game. Vuskovic is fit again after his ankle and played 90 in GW13, but the model still expects 78 minutes a game from him and projects 23.6. Hill joins Silva, so you would have two Bournemouth defenders, both at home to Hull this week.\n\nThe model's top plan sells Van Hecke instead of Vuskovic and projects 11.3, just 0.3 more. Our template rule says not to sell a player 60% or more owned near your rank for under 2 points over six weeks. Van Hecke is in 65% of those teams, Vuskovic in 21%, so the edition sells Vuskovic.\n\nTogether the two moves project +11.0 over GW14 to GW19, with no hit and £1.6m left. The best hit plan adds Muharemović at -4 and projects +10.7, lower than the call. Hill alone does not fit: it leaves the bank £0.1m short.\n\nNo price move looks likely before the 11:00 UK deadline. Hill is 25% and Gibbs-White 23% of the way to a rise, and Palmer 27% of the way to a fall. The model cannot see transfers made since the GW13 deadline, so check your squad before you confirm.",
+   "figure": {
+    "type": "bar",
+    "title": "Projected gain over GW14 to GW19, against no transfers",
+    "data": [
+     {
+      "label": "Roll both",
+      "value": 0
+     },
+     {
+      "label": "Hill only",
+      "value": 5.9
+     },
+     {
+      "label": "Add Muharemović, -4",
+      "value": 10.7
+     },
+     {
+      "label": "The call",
+      "value": 11.0,
+      "highlight": true
+     },
+     {
+      "label": "Van Hecke out instead",
+      "value": 11.3
+     }
+    ]
+   },
+   "deep": "d1"
+  },
+  {
+   "id": "r2",
+   "title": "How GW13 went",
+   "body": "These are facts from FPL and the prediction log. GW13 is scored provisionally until FPL runs its final check.\n\nYou scored 47 against an average of 39, and your rank moved from 117,277 to 126,829. You captained Haaland, as the edition advised, and he scored 8, doubled to 16. Silva was the best of the captain options with 9. You made one transfer, Calafiori for Virgil, and Virgil scored 2. Van Hecke played 45 minutes for 0. Your bench scored 12. The week's top scorer was Barnes with 15; he is in 27% of teams near your rank and in the planner's GW14 Free Hit team, but not in a free-transfer plan that beats the call.\n\nThe call was Hill for Vuskovic and Tavernier for Szoboszlai. It was not made. It would have netted +2 against a projected +4.2: Hill scored 8 against 5 for Vuskovic, and Tavernier 1 in 28 minutes against 2 for Szoboszlai. The call's eleven with its captain would have scored 50, three more than you did.\n\nThe Free Hit eleven would have scored 60 against 42 for the call's eleven, 18 more against a projected 2.8.\n\nThe model missed by 1.8 points a player on average across 366 players and was too low by 0.2 on balance. It gave hauls of 10 or more a 1.4% chance on average, and 2.9% of players hauled. That is the fourth week in a row the model has been too flat on hauls, which is one reason the edition does not take its captain pick raw.\n\nWhere that leaves you: 835 points, 41 behind the top 10k cutoff of 876 and 17 behind the top 50k at 852. A week ago the gaps were 37 and 15. The field near your rank is compressed, so the plan stays the same: small, repeatable edges and no hits that do not clear the bar.",
+   "figure": null,
+   "deep": null
+  },
+  {
+   "id": "r3",
+   "title": "Why the Free Hit still waits",
+   "body": "Your first Free Hit expires at the GW19 deadline, 1 Jan 18:30 UK. Every gameweek before then has all ten fixtures, so the chip is about fixtures and rotation, not rescuing a blank.\n\nAgainst your current squad the planner projects Free Hit gains of 4.3 to 7.7 a week, with GW14 the tallest bar at 7.7. Gibbs-White and Hill are both in the planner's GW14 Free Hit team, so most of that lead is the call itself. After the call the projected gains run from 2.9 to 4.6: GW14 4.6, GW18 4.1, GW19 3.5. The 0.5 between GW14 and GW18 is inside the one point this model cannot separate. The Free Hit chart in the data room shows the before-call bars (GW14 to GW19: 7.7, 4.3, 5.7, 5.0, 6.0, 5.9) because it measures your squad as it stands until the moves are made.\n\nIn GW13 the real gap was 18 points against a projected 2.8. One week does not show the chip was misplaced, but it does show how much wider the real gaps run than the projected ones.\n\nThe festive run puts three deadlines in seven days (26 Dec, 29 Dec and 1 Jan), when rotation is hardest to call and the v0 model has no rotation model at all. So GW18 and GW19 remain the window, and the decision stays on 26 Dec, with real team news.\n\nTwo things would bring it forward. If three or more of your starters are ruled out in the same week, the chip covers them in one go. If a week before GW18 leads the after-call curve by more than a point for two editions running, it is a real signal rather than noise. Neither is true this week. The model also has no betting-market input yet, so its fixture swings come from its own team strengths and should be read loosely.",
+   "figure": {
+    "type": "bar",
+    "title": "Projected Free Hit gain by gameweek, after the call",
+    "data": [
+     {
+      "label": "GW14",
+      "value": 4.6
+     },
+     {
+      "label": "GW15",
+      "value": 3.2
+     },
+     {
+      "label": "GW16",
+      "value": 3.2
+     },
+     {
+      "label": "GW17",
+      "value": 2.9
+     },
+     {
+      "label": "GW18",
+      "value": 4.1,
+      "highlight": true
+     },
+     {
+      "label": "GW19",
+      "value": 3.5
+     }
+    ]
+   },
+   "deep": "d2"
+  }
+ ],
+ "data_room": [
+  {
+   "id": "d1",
+   "title": "Two free transfers, weighed in full",
+   "body": "## Method\n\nThe planner scores a squad by the best eleven it can field each week from GW14 to GW19, with the captain counted twice, bench points at 10% and each later week weighted 8% less. A plan's gain is that score minus the score of making no transfers, minus 4 for each transfer beyond your two free ones. It searched every one and two transfer plan against the best projected players in each position, then extended the strongest with a third. Only legal squads count: three per club, within your £0.4m bank and your selling prices.\n\n## The numbers\n\n| Plan | Gain, 6 GWs | Hit | Bank after |\n|---|---|---|---|\n| Van Hecke, Palmer → Hill, Gibbs-White (model's top) | +11.3 | 0 | £1.4m |\n| Palmer, Vuskovic → Gibbs-White, Hill (the call) | +11.0 | 0 | £1.6m |\n| Van Hecke, Palmer, Vuskovic → Hill, Gibbs-White, Muharemović | +10.7 | -4 | £1.4m |\n| Rogers, Vuskovic → Gibbs-White, Hill | +10.1 | 0 | £0.1m |\n| Virgil, Palmer → Hill, Gibbs-White | +9.7 | 0 | £2.7m |\n| Vuskovic → Hill, roll one | +5.9 | 0 | short by £0.1m |\n| Roll both | 0 | 0 | £0.4m |\n\nGains are after any hit. Every plan in the top twelve buys Hill and Gibbs-White; they differ in who leaves and whether a third player comes in.\n\n## The players, projected\n\n| Player | Exp. minutes | GW14 | GW14 to GW19 | Owned near your rank |\n|---|---|---|---|---|\n| Hill | 90 | 5.8 | 31.8 | 9% |\n| Gibbs-White | 88 | 5.0 | 30.3 | 22% |\n| Vuskovic | 78 | 3.4 | 23.6 | 21% |\n| Van Hecke | 77 | 3.9 | 23.1 | 65% |\n| Palmer | 90 | 3.7 | 23.0 | 33% |\n\n## Why not the model's top plan\n\nIt sells Van Hecke instead of Vuskovic for 0.3 more over six weeks. Van Hecke and Vuskovic project within 0.5 of each other, with the same expected minutes, so the plan's lead is noise. Van Hecke is in 65% of teams near your rank, and our template rule keeps a 60%+ owned player unless the alternative projects 2 or more better over six weeks.\n\n## Why not a hit\n\nOur rule takes a -4 only when it beats the best free plan by 2 or more over the horizon and clears 6 over four gameweeks. The best hit plan, adding Muharemović, projects +10.7, below the call, so it fails the first test outright.\n\n## How confident we are\n\nFairly confident in selling Palmer: four straight 2-point games are facts, and his underlying numbers trail Gibbs-White's over the season, not just the last month. Less confident in Hill. Minutes are the model's weakest input, and it leans toward defenders who earn defensive contribution points: Hill averages 12.6 defensive actions per 90 minutes, and 1.6 of his projected 5.8 this week is defensive contribution. Bournemouth are fifth and have lost none of their last five, which is part of why both he and Silva project well.",
+   "figures": []
+  },
+  {
+   "id": "d2",
+   "title": "When to play your first Free Hit",
+   "intro": "Your first Free Hit expires at the GW19 deadline (1 Jan, 18:30 UK). There are no blank gameweeks before then, so its value comes from fixtures and rotation.",
+   "bottom_line": "Still GW18 or GW19. Decide on 26 Dec, with real team news.",
+   "recommended": 18,
+   "fallback": 19,
+   "body": "## What moved this week\n\nAgainst your current squad, GW14 is the tallest bar at 7.7, ahead of GW18 at 6.0 and GW19 at 5.9. That lead is mostly the call: Gibbs-White and Hill are both in the GW14 Free Hit team. After the call the curve flattens to between 2.9 and 4.6, with GW14 at 4.6 and GW18 at 4.1.\n\n## Why not GW14\n\nAfter the call, GW14 leads GW18 by 0.5, under the one point this model can tell apart. Playing it now also leaves nothing for the festive run, when three deadlines fall in seven days.\n\n## Why GW18 first, still\n\nGW18 comes after the Boxing Day games, so you see who was rested, and it keeps GW19 as a fallback. Waiting for GW19 leaves no second chance before the chip expires. If GW19 leads by more than a point on 26 Dec, play it there.\n\n## Last week, as a check\n\nIn GW13 the Free Hit eleven would have scored 60 against 42 for the call's eleven, 18 more, against a projected 2.8 (provisional). Over four weeks the real gaps have run from -6 to +20, far wider than the projected ones. That cuts both ways, so it does not argue for any one week.\n\n## How this was worked out\n\nFor each gameweek, the planner builds the best eleven your £101.5m budget allows, keeping money back for a cheap bench, and compares it with the best eleven from your squad. The captain counts double in both. Projections come from the v0 model.",
+   "confidence": "Not very, and that is why the call is to wait. Treat any gap under 1 point as a tie. Play it early only if three or more starters are out in the same week.",
+   "figures": [
+    {
+     "type": "bar",
+     "title": "Projected gain by gameweek",
+     "source": "free_hit_curve"
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "kind": "price",
+   "player_id": 60,
+   "text": "Hill is 25% of the way to a rise and Gibbs-White 23%. You buy both in the call; a rise before the 11:00 UK deadline is unlikely, and the moves still leave at least £1.4m if both rise."
+  },
+  {
+   "kind": "price",
+   "player_id": 154,
+   "text": "Palmer is 27% of the way to a fall. You sell him in the call; a fall before the deadline is unlikely, and it would cost £0.1m of his selling price."
+  },
+  {
+   "kind": "price",
+   "player_id": 112,
+   "text": "Van Hecke is 67% of the way to a rise. You keep him on the bench; a rise would add at most £0.1m to his £5.1m selling price."
+  },
+  {
+   "kind": "price",
+   "player_id": 268,
+   "text": "King is 57% of the way to a fall. He stays on your bench, so no action needed this week."
+  },
+  {
+   "kind": "price",
+   "player_id": 68,
+   "text": "Tavernier is 84% of the way to a rise, likely within a night or two. He is in 70% of teams near your rank but not in the call this week."
+  }
+ ],
+ "grading": null
+}

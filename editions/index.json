@@ -1,6 +1,14 @@
 {
- "current": 13,
+ "current": 14,
  "editions": [
+  {
+   "gw": 14,
+   "edition": 5,
+   "title": "Gibbs-White and Hill in, Haaland captain, the Free Hit waits.",
+   "published_at": "2026-12-04T03:14:05Z",
+   "file": "editions/gw14.json",
+   "data": "data/runs/gw14/app.json"
+  },
   {
    "gw": 13,
    "edition": 4,
