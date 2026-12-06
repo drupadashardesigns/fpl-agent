@@ -1,6 +1,6 @@
 {
  "fotmob": {
-  "built_at": "2026-12-05T09:49:57+00:00",
+  "built_at": "2026-12-06T09:30:21+00:00",
   "missing_teams": [],
   "fpl_unmatched": [
    {
@@ -17,6 +17,22 @@
     "name": "Femi Azeez",
     "team": "BHA",
     "minutes": 11,
+    "reason": "no FotMob player on the team with a matching name"
+   },
+   {
+    "id": 303,
+    "web_name": "Kipré",
+    "name": "Cédric Kipré",
+    "team": "IPS",
+    "minutes": 2,
+    "reason": "no FotMob player on the team with a matching name"
+   },
+   {
+    "id": 378,
+    "web_name": "McConnell",
+    "name": "James McConnell",
+    "team": "LIV",
+    "minutes": 1,
     "reason": "no FotMob player on the team with a matching name"
    }
   ],
