@@ -7,7 +7,9 @@
    "title": "Gibbs-White and Hill in, Haaland captain, the Free Hit waits.",
    "published_at": "2026-12-04T03:14:05Z",
    "file": "editions/gw14.json",
-   "data": "data/runs/gw14/app.json"
+   "data": "data/runs/gw14/app.json",
+   "graded": true,
+   "grade_summary": "Call -10 against +3.8 projected, captain Haaland 6, model off by 2.0 a player."
   },
   {
    "gw": 13,
@@ -17,7 +19,7 @@
    "file": "editions/gw13.json",
    "data": "data/runs/gw13/app.json",
    "graded": true,
-   "grade_summary": "Call +2 against +4.2 projected, captain Haaland 8, model off by 1.8 a player."
+   "grade_summary": "Call -6 against +10.0 projected, captain Haaland 8, model off by 1.8 a player."
   },
   {
    "gw": 12,
@@ -27,7 +29,7 @@
    "file": "editions/gw12.json",
    "data": "data/runs/gw12/app.json",
    "graded": true,
-   "grade_summary": "Call -1 against +4.8 projected, captain Haaland 9, model off by 1.9 a player."
+   "grade_summary": "Call -1 against +7.9 projected, captain Haaland 9, model off by 1.9 a player."
   },
   {
    "gw": 11,
@@ -37,7 +39,7 @@
    "file": "editions/gw11.json",
    "data": "data/runs/gw11/app.json",
    "graded": true,
-   "grade_summary": "Call +1 against +13.3 projected, captain Haaland 2, model off by 2.0 a player."
+   "grade_summary": "Call +9 against +18.5 projected, captain Haaland 2, model off by 2.0 a player."
   },
   {
    "gw": 10,
@@ -47,7 +49,7 @@
    "file": "editions/gw10.json",
    "data": "data/runs/gw10/app.json",
    "graded": true,
-   "grade_summary": "Call -1 against +18.7 projected, captain Haaland 2, model off by 1.9 a player."
+   "grade_summary": "Call +7 against +23.9 projected, captain Haaland 2, model off by 1.9 a player."
   }
  ]
 }

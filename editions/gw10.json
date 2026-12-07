@@ -449,31 +449,32 @@
  ],
  "grading": {
   "gw": 10,
-  "scored_at": "2026-12-06T09:30:22+00:00",
+  "scored_at": "2026-12-07T10:33:49+00:00",
   "final": true,
-  "summary": "Call -1 against +18.7 projected, captain Haaland 2, model off by 1.9 a player.",
+  "summary": "Call +7 against +23.9 projected, captain Haaland 2, model off by 1.9 a player.",
   "lines": [
-   "The call netted -1 points over GW10 to GW13 against +18.7 projected (Gabriel 12 for Calafiori 7, Tavernier 22 for Szoboszlai 28). It beat 2 of 4 alternatives.",
+   "The call netted +7 points over GW10 to GW14 against +23.9 projected (Gabriel 22 for Calafiori 9, Tavernier 24 for Szoboszlai 30). It beat 3 of 4 alternatives.",
    "Captain Haaland scored 2, 6th of 6 candidates; Barry was best with 16. The edition overrode the model's pick, Gabriel, who scored 8.",
-   "The hit option (Add Mbeumo for -4) would have netted -7 against +5 for the best free plan, so skipping it was right.",
+   "The hit option (Add Mbeumo for -4) would have netted +2 against +13 for the best free plan, so skipping it was right.",
    "Holding the Free Hit: its eleven scored 62 against 68 for the call's eleven (-6, projected +2.0), so waiting was right this week.",
    "Projections missed by 1.9 points a player on average across 363 players (too low by 0.3 on balance).",
    "You scored 70, against an average of 55; the call's eleven with its captain would have scored 70."
   ],
   "call": {
-   "actual": -1,
-   "projected": 18.7,
+   "actual": 7,
+   "projected": 23.9,
    "gws": [
     10,
     11,
     12,
-    13
+    13,
+    14
    ],
    "horizon": [
     10,
     15
    ],
-   "beat": 2,
+   "beat": 3,
    "tied": 0,
    "of": 4,
    "transfers": [
@@ -482,16 +483,16 @@
      "in": 4,
      "out_name": "Calafiori",
      "in_name": "Gabriel",
-     "out_pts": 7,
-     "in_pts": 12
+     "out_pts": 9,
+     "in_pts": 22
     },
     {
      "out": 368,
      "in": 68,
      "out_name": "Szoboszlai",
      "in_name": "Tavernier",
-     "out_pts": 28,
-     "in_pts": 22
+     "out_pts": 30,
+     "in_pts": 24
     }
    ]
   },
@@ -561,8 +562,8 @@
     "id": "hit",
     "name": "Add Mbeumo for -4",
     "hits": 4,
-    "actual": -7,
-    "best_free": 5,
+    "actual": 2,
+    "best_free": 13,
     "best_free_name": "Gabriel only, roll one",
     "paid": false,
     "advised": false

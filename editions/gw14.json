@@ -423,5 +423,252 @@
    "text": "Tavernier is 84% of the way to a rise, likely within a night or two. He is in 70% of teams near your rank but not in the call this week."
   }
  ],
- "grading": null
+ "grading": {
+  "gw": 14,
+  "scored_at": "2026-12-07T10:33:49+00:00",
+  "final": false,
+  "summary": "Call -10 against +3.8 projected, captain Haaland 6, model off by 2.0 a player.",
+  "lines": [
+   "The call netted -10 points over GW14 against +3.8 projected (Gibbs-White 3 for Palmer 5, Hill 1 for Vuskovic 9). It beat 1 of 3 alternatives.",
+   "Captain Haaland scored 6, 3rd of 6 candidates; Calvert-Lewin was best with 13. The edition overrode the model's pick, Hill, who scored 1.",
+   "The hit option (Add Muharemović for -4) would have netted -12 against 0 for the best free plan, so skipping it was right.",
+   "Holding the Free Hit: its eleven scored 56 against 44 for the call's eleven (+12, projected +4.6), so waiting cost 12 points this week.",
+   "Projections missed by 2.0 points a player on average across 372 players (too low by 0.2 on balance).",
+   "You scored 67; the call's eleven with its captain would have scored 50."
+  ],
+  "call": {
+   "actual": -10,
+   "projected": 3.8,
+   "gws": [
+    14
+   ],
+   "horizon": [
+    14,
+    19
+   ],
+   "beat": 1,
+   "tied": 0,
+   "of": 3,
+   "transfers": [
+    {
+     "out": 154,
+     "in": 480,
+     "out_name": "Palmer",
+     "in_name": "Gibbs-White",
+     "out_pts": 5,
+     "in_pts": 3
+    },
+    {
+     "out": 504,
+     "in": 60,
+     "out_name": "Vuskovic",
+     "in_name": "Hill",
+     "out_pts": 9,
+     "in_pts": 1
+    }
+   ]
+  },
+  "captain": {
+   "pick": 411,
+   "name": "Haaland",
+   "actual": 6,
+   "mins": 90,
+   "projected": 5.48,
+   "best": 346,
+   "best_actual": 13,
+   "beat": 3,
+   "tied": 0,
+   "of": 5,
+   "model_pick": 60,
+   "model_actual": 1,
+   "template": 411,
+   "template_actual": 6,
+   "override": true
+  },
+  "captain_candidates": [
+   {
+    "id": 411,
+    "name": "Haaland",
+    "projected": 5.48,
+    "actual": 6,
+    "mins": 90
+   },
+   {
+    "id": 60,
+    "name": "Hill",
+    "projected": 5.83,
+    "actual": 1,
+    "mins": 90
+   },
+   {
+    "id": 566,
+    "name": "Silva",
+    "projected": 5.82,
+    "actual": 1,
+    "mins": 90
+   },
+   {
+    "id": 346,
+    "name": "Calvert-Lewin",
+    "projected": 5.26,
+    "actual": 13,
+    "mins": 90
+   },
+   {
+    "id": 480,
+    "name": "Gibbs-White",
+    "projected": 5.01,
+    "actual": 3,
+    "mins": 90
+   },
+   {
+    "id": 249,
+    "name": "Barry",
+    "projected": 4.9,
+    "actual": 8,
+    "mins": 90
+   }
+  ],
+  "hits": [
+   {
+    "id": "hit",
+    "name": "Add Muharemović for -4",
+    "hits": 4,
+    "actual": -12,
+    "best_free": 0,
+    "best_free_name": "Roll both",
+    "paid": false,
+    "advised": false
+   }
+  ],
+  "free_hit": {
+   "played": false,
+   "advice": "Still GW18 or GW19. Decide on 26 Dec, with real team news.",
+   "recommended_gw": 18,
+   "fh_actual": 56,
+   "xi_actual": 44,
+   "gain_actual": 12,
+   "gain_projected": 4.6
+  },
+  "team": {
+   "xi_actual": 44,
+   "captain_bonus": 6,
+   "total": 50,
+   "projected": 58.3
+  },
+  "followed": {
+   "transfers_made": [
+    {
+     "out": 40,
+     "in": 68,
+     "out_name": "Rogers",
+     "in_name": "Tavernier"
+    },
+    {
+     "out": 368,
+     "in": 460,
+     "out_name": "Szoboszlai",
+     "in_name": "Willock"
+    },
+    {
+     "out": 154,
+     "in": 453,
+     "out_name": "Palmer",
+     "in_name": "Barnes"
+    },
+    {
+     "out": 1,
+     "in": 226,
+     "out_name": "Raya",
+     "in_name": "Pickford"
+    },
+    {
+     "out": 115,
+     "in": 449,
+     "out_name": "De Cuyper",
+     "in_name": "Hall"
+    },
+    {
+     "out": 504,
+     "in": 230,
+     "out_name": "Vuskovic",
+     "in_name": "Branthwaite"
+    },
+    {
+     "out": 268,
+     "in": 45,
+     "out_name": "King",
+     "in_name": "McGinn"
+    },
+    {
+     "out": 356,
+     "in": 334,
+     "out_name": "Virgil",
+     "in_name": "Muharemović"
+    },
+    {
+     "out": 112,
+     "in": 330,
+     "out_name": "Van Hecke",
+     "in_name": "Bogle"
+    },
+    {
+     "out": 45,
+     "in": 426,
+     "out_name": "McGinn",
+     "in_name": "B.Fernandes"
+    },
+    {
+     "out": 249,
+     "in": 79,
+     "out_name": "Barry",
+     "in_name": "Evanilson"
+    },
+    {
+     "out": 124,
+     "in": 53,
+     "out_name": "Groß",
+     "in_name": "Manzambi"
+    }
+   ],
+   "transfers_matched": 0,
+   "transfers_recommended": 2,
+   "captain": 426,
+   "captain_name": "B.Fernandes",
+   "captain_followed": false,
+   "chip": "freehit",
+   "points": 67,
+   "hit": 0,
+   "rank": 69925
+  },
+  "model": {
+   "all": {
+    "n": 372,
+    "mae": 1.97,
+    "bias": -0.2,
+    "rmse": 2.85,
+    "projected": 2.26,
+    "actual": 2.45,
+    "mins_mae": 21.1
+   },
+   "regulars": {
+    "n": 159,
+    "mae": 2.46,
+    "bias": 0.22,
+    "rmse": 3.15,
+    "projected": 3.53,
+    "actual": 3.31,
+    "mins_mae": 14.4
+   },
+   "calibration": {
+    "n": 352,
+    "haul_projected": 1.4,
+    "haul_actual": 4.0,
+    "blank_projected": 69.9,
+    "blank_actual": 70.7,
+    "brier_haul": 0.038,
+    "brier_blank": 0.217
+   }
+  }
+ }
 }
