@@ -99,7 +99,9 @@ def run(entry_id: int, horizon: int, with_ownership: bool) -> Path:
     ent, hist, trs = fpl_api.entry(entry_id), fpl_api.history(entry_id), fpl_api.transfers(entry_id)
     pk = fpl_api.picks(entry_id, cur)
     fpl_api.save_json({"source": f"FPL entry/{entry_id}/history/", **hist}, out / "entry_history.json")
-    state = planner.squad_state(bs, hist, trs, pk)
+    # A Free Hit squad reverts after its week: plan from the squad (and bank) held before it.
+    pk_squad = fpl_api.picks(entry_id, cur - 1) if pk.get("active_chip") == "freehit" and cur > 1 else pk
+    state = planner.squad_state(bs, hist, trs, pk_squad)
 
     ids = [p["id"] for p in bs["elements"] if p["minutes"] >= 90]
     summaries = fpl_api.element_summaries(ids)

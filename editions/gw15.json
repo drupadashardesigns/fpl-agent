@@ -1,0 +1,459 @@
+{
+ "gw": 15,
+ "edition": 6,
+ "deadline_utc": "2026-12-12T13:30:00Z",
+ "published_at": "2026-12-11T03:13:52Z",
+ "title": "Gabriel and Gibbs-White in, Haaland captain, no chips until GW20.",
+ "status": {
+  "overall_rank": 70088,
+  "gap_top10k": 32,
+  "gap_top50k": 7,
+  "free_transfers": 2,
+  "bank": 0.4,
+  "chips_left": []
+ },
+ "call": {
+  "transfers": [
+   {
+    "out": "Palmer",
+    "out_id": 154,
+    "in": "Gibbs-White",
+    "in_id": 480,
+    "why": "Palmer has scored 2, 2, 2 and 5 in his last four games with 90 minutes in three of them; Gibbs-White projects 30.8 over GW15 to GW20 against 23.6."
+   },
+   {
+    "out": "Virgil",
+    "out_id": 356,
+    "in": "Gabriel",
+    "in_id": 4,
+    "why": "Virgil is a 75% chance with a knee injury and projects 18.6 over GW15 to GW20; Gabriel projects 31.3 with 90 expected minutes a game."
+   }
+  ],
+  "captain": "Haaland",
+  "captain_id": 411,
+  "vice": "Groß",
+  "vice_id": 124,
+  "lineup": {
+   "xi": [
+    "Raya",
+    "Gabriel",
+    "De Cuyper",
+    "Vuskovic",
+    "Silva",
+    "Groß",
+    "Gibbs-White",
+    "Szoboszlai",
+    "Haaland",
+    "Barry",
+    "Calvert-Lewin"
+   ],
+   "bench": [
+    "Suzuki",
+    "Van Hecke",
+    "Rogers",
+    "King"
+   ]
+  },
+  "chip": null,
+  "projected_gain": 12.0,
+  "horizon": [
+   15,
+   20
+  ],
+  "bank_after": 0.1
+ },
+ "headlines": [
+  {
+   "id": "h1",
+   "kicker": "The call",
+   "tone": "decision",
+   "title": "Gabriel and Gibbs-White in for Virgil and Palmer",
+   "dek": "Your Free Hit squad has reverted, so you are back to the GW13 team with two free transfers and £0.4m. Selling Virgil and Palmer for Gabriel and Gibbs-White projects 12.0 points more than no move over GW15 to GW20, with no hit and £0.1m left. Gibbs-White was last week's call too; the Free Hit meant it was never made.",
+   "read": "r1",
+   "evidence": {
+    "src": "v0 projections and the transfer planner, GW15 run",
+    "facts": [
+     {
+      "k": "The call, GW15 to GW20",
+      "v": "+12.0 pts, no hit"
+     },
+     {
+      "k": "Gabriel / Virgil, 6 GWs",
+      "v": "31.3 / 18.6"
+     },
+     {
+      "k": "Gibbs-White / Palmer, 6 GWs",
+      "v": "30.8 / 23.6"
+     },
+     {
+      "k": "Hill instead of Gabriel",
+      "v": "+10.9, £2.5m left"
+     },
+     {
+      "k": "Best hit plan, add Rudoni",
+      "v": "+10.1 after the -4"
+     },
+     {
+      "k": "Bank after",
+      "v": "£0.1m"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "Compare the plans in the planner"
+    }
+   }
+  },
+  {
+   "id": "h2",
+   "kicker": "Gameweek 14",
+   "tone": "review",
+   "title": "Your Free Hit scored 67, rank up to 70,088",
+   "dek": "You played the Free Hit and scored 67 against an average of 48, with Bruno Fernandes captain for 16, doubled to 32. Your rank moved from 142,290 to 70,088. The edition's call, which waited on the chip, would have scored 50 with its captain.",
+   "read": "r2",
+   "evidence": {
+    "src": "FPL entry history and the prediction log, GW14 final",
+    "facts": [
+     {
+      "k": "Your score / average",
+      "v": "67 / 48"
+     },
+     {
+      "k": "Rank after GW13 / after GW14",
+      "v": "142,290 / 70,088"
+     },
+     {
+      "k": "Captain Bruno Fernandes",
+      "v": "16, doubled to 32"
+     },
+     {
+      "k": "The call's eleven with its captain",
+      "v": "50"
+     },
+     {
+      "k": "Gap to top 10k / top 50k",
+      "v": "32 / 7"
+     },
+     {
+      "k": "Model miss, GW14",
+      "v": "2.0 a player, 372 players"
+     }
+    ],
+    "action": {
+     "kind": "gw9",
+     "label": "Show all 15 players"
+    }
+   }
+  },
+  {
+   "id": "h3",
+   "kicker": "Captain",
+   "tone": "decision",
+   "title": "Haaland captain at home to Chelsea, Groß vice",
+   "dek": "Haaland projects 6.1 against Chelsea at home, the highest in your squad by 0.9, with Groß next at 5.1 at home to Everton. Haaland is in 94% of teams near your rank, so he is both the model's pick and the safe one. The model gives him a 16% chance of 10 or more and a 21% chance of 2 or fewer.",
+   "read": null,
+   "evidence": {
+    "src": "GW15 projections, 600 sampled teams near your rank",
+    "facts": [
+     {
+      "k": "Projected GW15: Haaland / Groß / Gabriel / Gibbs-White",
+      "v": "6.1 / 5.1 / 4.9 / 4.8"
+     },
+     {
+      "k": "Chance of 10+: Haaland / Groß / Gibbs-White",
+      "v": "16% / 10% / 10%"
+     },
+     {
+      "k": "Chance of 2 or fewer: Haaland / Groß / Gibbs-White",
+      "v": "21% / 27% / 33%"
+     },
+     {
+      "k": "Haaland owned near your rank",
+      "v": "94%"
+     },
+     {
+      "k": "Haaland, GW11 to GW14",
+      "v": "2, 9, 8, 6 points"
+     }
+    ],
+    "action": {
+     "kind": "captain",
+     "label": "Compare captains in the planner"
+    }
+   }
+  },
+  {
+   "id": "h4",
+   "kicker": "Prices",
+   "tone": "decision",
+   "title": "Make the moves before tonight's price update",
+   "dek": "Gabriel is 53% of the way to a rise and Palmer 18% of the way to a fall. The call leaves £0.1m, so one rise still fits, but a rise and a fall together would leave you £0.1m short. There is one update before the deadline, at 00:00 UK tonight, so confirm the transfers today.",
+   "read": "r1",
+   "evidence": {
+    "src": "FPL price-change progress, 11 Dec 03:10 UTC",
+    "facts": [
+     {
+      "k": "Gabriel, toward a rise",
+      "v": "53%"
+     },
+     {
+      "k": "Palmer, toward a fall",
+      "v": "18%"
+     },
+     {
+      "k": "Bank after the call",
+      "v": "£0.1m"
+     },
+     {
+      "k": "Groß, toward a fall (you keep him)",
+      "v": "94%"
+     },
+     {
+      "k": "Price updates before the deadline",
+      "v": "1, at 00:00 UK"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "Open the transfer planner"
+    }
+   }
+  },
+  {
+   "id": "h5",
+   "kicker": "Template",
+   "tone": "template",
+   "title": "Calvert-Lewin starts, Van Hecke drops to the bench",
+   "dek": "The model's best eleven benches Calvert-Lewin, away at Liverpool, for Van Hecke by 0.14 points. Calvert-Lewin is in 81% of top 10k teams and scored 13 last week, so the edition starts him: a gap that small is noise, and benching a player the field owns is the bigger risk. Ownership this week comes from a Free Hit gameweek, so read it with care.",
+   "read": "r3",
+   "evidence": {
+    "src": "GW15 projections, 600 top 10k and 600 teams near your rank, GW14 picks",
+    "facts": [
+     {
+      "k": "Projected GW15: Van Hecke / Calvert-Lewin",
+      "v": "4.30 / 4.16"
+     },
+     {
+      "k": "Owned in the top 10k: Calvert-Lewin / Van Hecke",
+      "v": "81% / 49%"
+     },
+     {
+      "k": "Owned near your rank: Calvert-Lewin / Van Hecke",
+      "v": "65% / 46%"
+     },
+     {
+      "k": "Top 10k teams on a Free Hit in GW14",
+      "v": "137 of 600"
+     },
+     {
+      "k": "Calvert-Lewin, GW14",
+      "v": "13 points"
+     }
+    ],
+    "action": {
+     "kind": "players-own",
+     "label": "See ownership near your rank"
+    }
+   }
+  },
+  {
+   "id": "h6",
+   "kicker": "Chips",
+   "tone": "chip",
+   "title": "No chips until GW20, so bank a transfer for Christmas",
+   "dek": "All four first-set chips are used, and the second set opens after the GW19 deadline on 1 Jan. The festive run puts three deadlines in seven days from 26 Dec. Using both transfers now leaves one for GW16; rolling it there takes two into GW17, which is what the risk framework asks for.",
+   "read": "r4",
+   "evidence": {
+    "src": "FPL chip history and fixtures, planner free-transfer rules",
+    "facts": [
+     {
+      "k": "First-set chips used",
+      "v": "BB GW1, WC GW3, TC GW4, FH GW14"
+     },
+     {
+      "k": "Free transfers: now / GW16 after the call",
+      "v": "2 / 1"
+     },
+     {
+      "k": "GW17 if you roll in GW16",
+      "v": "2"
+     },
+     {
+      "k": "Festive deadlines",
+      "v": "26 Dec, 29 Dec, 1 Jan"
+     },
+     {
+      "k": "Second set usable from",
+      "v": "GW20, 5 Jan deadline"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "See the chip calendar"
+    }
+   }
+  }
+ ],
+ "reads": [
+  {
+   "id": "r1",
+   "title": "Why Virgil and Palmer go",
+   "body": "A Free Hit squad lasts one week. Your team is back to the fifteen you held after GW13, with two free transfers and £0.4m in the bank. No new free transfer is earned in a Free Hit week, so you have the two you banked, not three.\n\nPalmer is the sale the edition has wanted for two weeks. These are facts: across GW11 to GW14 he scored 2, 2, 2 and 5, playing 90 minutes in three of those games and 82 in the fourth. He has 5.03 expected goal involvements (FPL's xGI) in 1,230 minutes this season. Gibbs-White has 7.98 in 1,170 minutes and scored 13 and 8 in GW12 and GW13. The projection follows: over GW15 to GW20 Gibbs-White projects 30.8 points and Palmer 23.6. Palmer starts at Man City this week; Gibbs-White is at Sunderland, then Everton at home.\n\nVirgil is the new sale. He is listed with a knee injury and a 75% chance of playing, so the model expects 68 minutes a game from him and projects 18.6 over six weeks, the lowest of your starting defenders. Gabriel projects 31.3, with 90 expected minutes and Arsenal top of the table with the fewest expected goals conceded. Arsenal play Bournemouth, Man United, Palace, Fulham and Ipswich in the next five.\n\nTogether the two moves project +12.0 over GW15 to GW20, no hit, £0.1m left. The closest alternative buys Hill instead of Gabriel: +10.9 and £2.5m left. The 1.1 gap is small, and the spare £2.4m is a fair reason to prefer Hill if you already have a GW16 move in mind. Without one, the edition follows the model. The best hit plan adds Rudoni for -4 and projects +10.1, below the call, so it fails our hit rule outright.\n\nPrices: Gabriel is 53% of the way to a rise and Palmer 18% toward a fall, with one update at 00:00 UK before the deadline. A rise alone still fits in the £0.1m. A rise plus a fall would not. Make both moves today. The model cannot see transfers made since the GW14 deadline, so check your squad before you confirm.",
+   "figure": {
+    "type": "bar",
+    "title": "Projected gain over GW15 to GW20, against no transfers",
+    "data": [
+     {
+      "label": "Roll both",
+      "value": 0
+     },
+     {
+      "label": "Gabriel only (£1.4m short)",
+      "value": 6.9
+     },
+     {
+      "label": "Add Rudoni, -4",
+      "value": 10.1
+     },
+     {
+      "label": "Hill instead of Gabriel",
+      "value": 10.9
+     },
+     {
+      "label": "The call",
+      "value": 12.0,
+      "highlight": true
+     }
+    ]
+   },
+   "deep": "d1"
+  },
+  {
+   "id": "r2",
+   "title": "How GW14 went",
+   "body": "These are facts from FPL and the prediction log. GW14 is final.\n\nYou played your first Free Hit in GW14, a month earlier than the edition advised, and it paid. You scored 67 against an average of 48, and your rank moved from 142,290 to 70,088, your best of the season. Bruno Fernandes, your captain, scored 16, the joint highest in the game, doubled to 32. Calvert-Lewin added 13. Your Free Hit bench scored 11.\n\nThe edition's call was to wait on the chip, buy Gibbs-White and Hill, and captain Haaland. Its eleven with Haaland as captain would have scored 50, so your choice beat it by 17. Haaland scored 6. Calvert-Lewin, with 13, was the best of the captain candidates the edition listed. The planner's own GW14 Free Hit team would have scored 56, so your team also beat the model's version of the chip.\n\nThe model missed by 2.0 points a player on average across 372 players and was too low by 0.2 on balance. Over five scored weeks it misses by 1.94 a player, and it still gives hauls of 10 or more a 1.4% chance on average against 4.1% that happen. That flatness is why the edition does not take its captain pick raw.\n\nWhere that leaves you: 902 points, 32 behind the top 10k cutoff of 934 and 7 behind the top 50k at 909. A week ago the gaps were 41 and 17.",
+   "figure": null,
+   "deep": null
+  },
+  {
+   "id": "r3",
+   "title": "Reading the field after a Free Hit week",
+   "body": "Ownership comes from sampling 600 top 10k teams and 600 teams near your rank at their last deadline. This week that deadline was GW14, and 137 of the 600 top 10k teams played a Free Hit. Their GW14 squads revert, so the sample overstates players bought for one week. Tavernier (80% of the top 10k), Muharemović (78%) and Barnes (63%) all look like template players in this sample, and some of that is Free Hit noise. Captaincy is skewed the same way: the top 10k split Calvert-Lewin 40%, Bruno Fernandes 30% and Haaland 21% in GW14, which says more about Free Hit squads than about the armband this week.\n\nThe numbers we lean on are the ones least affected. Haaland is in 94% of teams near your rank, so the captaincy stays simple. Calvert-Lewin is in 81% of top 10k teams and 65% near your rank, and he was in most of those squads before the Free Hit too.\n\nThe model's best eleven for GW15 starts Van Hecke, away at Hull, and benches Calvert-Lewin, away at Liverpool, by 0.14 points: 4.30 against 4.16. That gap is far inside the model's 1.94-point average miss. When a player most of the field owns sits on your bench and scores, you lose ground on everyone; when an unowned starter blanks, you lose very little. So the edition starts Calvert-Lewin. The projected eleven barely changes: 57.5 with Calvert-Lewin against 57.6 with Van Hecke, captain included.\n\nNone of the template players you do not own appears in a plan that beats the call, so none earns a transfer this week. Next week's sample comes from GW15, a normal week, and should be cleaner.",
+   "figure": {
+    "type": "table",
+    "title": "Top 10k ownership from the GW14 sample, with projections over GW15 to GW20",
+    "data": {
+     "columns": [
+      "Player",
+      "Top 10k",
+      "Near your rank",
+      "Projected, 6 GWs",
+      "You own"
+     ],
+     "rows": [
+      [
+       "Haaland",
+       "95%",
+       "94%",
+       "33.1",
+       "Yes"
+      ],
+      [
+       "Calvert-Lewin",
+       "81%",
+       "65%",
+       "27.4",
+       "Yes"
+      ],
+      [
+       "Tavernier",
+       "80%",
+       "81%",
+       "26.0",
+       "No"
+      ],
+      [
+       "Muharemović",
+       "78%",
+       "64%",
+       "28.8",
+       "No"
+      ],
+      [
+       "Groß",
+       "65%",
+       "64%",
+       "29.6",
+       "Yes"
+      ],
+      [
+       "Barnes",
+       "63%",
+       "65%",
+       "26.7",
+       "No"
+      ],
+      [
+       "Silva",
+       "62%",
+       "50%",
+       "30.3",
+       "Yes"
+      ],
+      [
+       "De Cuyper",
+       "59%",
+       "69%",
+       "27.2",
+       "Yes"
+      ]
+     ]
+    }
+   },
+   "deep": null
+  },
+  {
+   "id": "r4",
+   "title": "Getting through Christmas without a chip",
+   "body": "Your first set is spent: Bench Boost in GW1, Wildcard in GW3, Triple Captain in GW4 and Free Hit in GW14. The second set becomes usable after the GW19 deadline, 1 Jan 18:30 UK, and the chip calendar points it at the forecast blanks and doubles from GW30. So the festive run is played on free transfers alone.\n\nThat run is GW17 to GW19, with deadlines on 26 Dec, 29 Dec and 1 Jan. Three deadlines in seven days is when rotation and late injuries pile up, and the v0 model has no rotation model at all. Our risk framework says to go into a run like this with two free transfers.\n\nThe arithmetic: the call uses both transfers this week, which leaves one for GW16. Roll it in GW16 and you have two for GW17, then one more each for GW18 and GW19. Rolling both now instead would give three in GW16, but it gives up about 12 projected points over six weeks and keeps a 75% Virgil and a misfiring Palmer, so it is the worse trade.\n\nOne caveat: if a starter is ruled out before the GW16 deadline, using that one transfer to cover him is still right. A forced move in GW16 leaves one for GW17, and the bench, with Van Hecke, Rogers and Suzuki, can carry a single absence.",
+   "figure": null,
+   "deep": null
+  }
+ ],
+ "data_room": [
+  {
+   "id": "d1",
+   "title": "Two free transfers after a Free Hit, weighed in full",
+   "body": "## Method\n\nThe planner scores a squad by the best eleven it can field each week from GW15 to GW20, with the captain counted twice, bench points at 10% and each later week weighted 8% less. A plan's gain is that score minus the score of making no transfers, minus 4 for each transfer beyond your two free ones. It searched every one and two transfer plan against the best projected players in each position, then extended the strongest with a third. Only legal squads count: three per club, within your £0.4m bank and your selling prices.\n\nThis week the engine first had to be corrected. It read your GW14 picks, which were your Free Hit team, and planned from that squad. It now plans from the squad that carries forward, the one you held after GW13, and ignores Free Hit purchases when it works out selling prices.\n\n## The numbers\n\n| Plan | Gain, 6 GWs | Hit | Bank after |\n|---|---|---|---|\n| Virgil, Palmer → Gabriel, Gibbs-White (the call) | +12.0 | 0 | £0.1m |\n| Virgil, Palmer → Hill, Gibbs-White | +10.9 | 0 | £2.5m |\n| Van Hecke, Palmer → Hill, Gibbs-White | +10.1 | 0 | £1.2m |\n| Virgil, Palmer, King → Gabriel, Gibbs-White, Rudoni | +10.1 | -4 | £0.2m |\n| Virgil, Rogers → Hill, Gibbs-White | +9.9 | 0 | £1.0m |\n| Virgil, Palmer → Muharemović, Gibbs-White | +9.7 | 0 | £3.0m |\n| Virgil → Gabriel, roll one | +6.9 | 0 | short by £1.4m |\n| Roll both | 0 | 0 | £0.4m |\n\nGains are after any hit. Every plan in the top twelve buys Gibbs-White, and all but one sell Palmer or Rogers. They differ mainly in which defender comes in.\n\n## The players, projected\n\n| Player | Exp. minutes | GW15 | GW15 to GW20 | Chance of 10+ GW15 | Owned near your rank |\n|---|---|---|---|---|---|\n| Gabriel | 90 | 4.9 | 31.3 | 8% | 25% |\n| Gibbs-White | 88 | 4.8 | 30.8 | 10% | 30% |\n| Hill | 90 | 4.5 | 30.1 | 3% | 30% |\n| Palmer | 87 | 3.4 | 23.6 | 3% | 8% |\n| Virgil | 68 | 3.1 | 18.6 | 1% | 6% |\n\n## Gabriel or Hill\n\nThe model prefers Gabriel by 1.1 points over six weeks. Gabriel's projection has more upside: 0.68 of his 4.9 this week is goals, from 2.07 expected goals this season, and he has an 8% chance of 10 or more against 3% for Hill. Hill's projection leans on defensive contribution: 1.54 of his 4.5 this week, from 12.1 defensive actions per 90 minutes. The model is known to lean toward DefCon defenders, which, if anything, flatters Hill. Hill keeps £2.4m more in the bank, which matters only if you plan a bigger move soon. On balance the edition takes the model's pick.\n\n## Why not a hit\n\nOur rule takes a -4 only when it beats the best free plan by 2 or more over the horizon and clears 6 over four gameweeks. The best hit plan, adding Rudoni for King, projects +10.1, 1.9 below the call, so it fails the first test.\n\n## How confident we are\n\nFairly confident in selling Palmer: his poor run is a month of facts, and his season xGI trails Gibbs-White's in a similar number of minutes. Fairly confident in selling Virgil, because a 75% knee flag and the lowest projection among your defenders point the same way. Less confident in Gabriel over Hill, where the gap is inside the model's noise. Minutes remain the model's weakest input, with an average miss of 22 minutes a player over five scored weeks.",
+   "figures": []
+  }
+ ],
+ "alerts": [
+  {
+   "kind": "price",
+   "player_id": 4,
+   "text": "Gabriel is 53% of the way to a rise. You buy him in the call; a rise tonight would use the last £0.1m of the bank, so make the move today."
+  },
+  {
+   "kind": "price",
+   "player_id": 154,
+   "text": "Palmer is 18% of the way to a fall. You sell him in the call; a fall is unlikely tonight, but together with a Gabriel rise it would leave you £0.1m short."
+  },
+  {
+   "kind": "price",
+   "player_id": 124,
+   "text": "Groß is 94% of the way to a fall, likely tonight. You keep him and he is vice-captain; a fall would cut his selling price by £0.1m, to £5.8m."
+  },
+  {
+   "kind": "price",
+   "player_id": 60,
+   "text": "Hill is 70% of the way to a rise. He is the alternative to Gabriel in the call; a rise would still leave £2.4m in that plan."
+  },
+  {
+   "kind": "price",
+   "player_id": 68,
+   "text": "Tavernier is 47% of the way to a fall. He is not in your squad, so no action needed."
+  }
+ ],
+ "grading": null
+}

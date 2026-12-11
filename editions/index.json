@@ -1,6 +1,14 @@
 {
- "current": 14,
+ "current": 15,
  "editions": [
+  {
+   "gw": 15,
+   "edition": 6,
+   "title": "Gabriel and Gibbs-White in, Haaland captain, no chips until GW20.",
+   "published_at": "2026-12-11T03:13:52Z",
+   "file": "editions/gw15.json",
+   "data": "data/runs/gw15/app.json"
+  },
   {
    "gw": 14,
    "edition": 5,

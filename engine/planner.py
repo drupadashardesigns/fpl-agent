@@ -64,6 +64,10 @@ class SquadState:
 
 
 def squad_state(bs, history, transfers, picks) -> SquadState:
+    """`picks` must be the squad that carries into the next gameweek (see cli.run:
+    after a Free Hit that is the previous week's picks, not the Free Hit team)."""
+    fh = {c["event"] for c in history.get("chips", []) if c["name"] == "freehit"}
+    transfers = [t for t in transfers if t["event"] not in fh]   # Free Hit buys revert, so never set a purchase price
     squad = [p["element"] for p in picks["picks"]]
     return SquadState(
         squad=squad,
