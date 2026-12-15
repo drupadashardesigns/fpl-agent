@@ -455,5 +455,184 @@
    "text": "Tavernier is 47% of the way to a fall. He is not in your squad, so no action needed."
   }
  ],
- "grading": null
+ "grading": {
+  "gw": 15,
+  "scored_at": "2026-12-15T20:55:00+00:00",
+  "final": true,
+  "summary": "Call -3 against +3.2 projected, captain Haaland 6, model off by 2.0 a player.",
+  "lines": [
+   "The call netted -3 points over GW15 against +3.2 projected (Gibbs-White 2 for Palmer 7, Gabriel 2 for Virgil 0). It beat 1 of 4 alternatives.",
+   "Captain Haaland scored 6, 2nd of 7 candidates; Groß was best with 10.",
+   "The hit option (Add Rudoni for -4) would have netted -5 against +3 for the best free plan, so skipping it was right.",
+   "Projections missed by 2.0 points a player on average across 376 players (too low by 0.2 on balance).",
+   "You scored 48, against an average of 55; the call's eleven with its captain would have scored 43."
+  ],
+  "call": {
+   "actual": -3,
+   "projected": 3.2,
+   "gws": [
+    15
+   ],
+   "horizon": [
+    15,
+    20
+   ],
+   "beat": 1,
+   "tied": 0,
+   "of": 4,
+   "transfers": [
+    {
+     "out": 154,
+     "in": 480,
+     "out_name": "Palmer",
+     "in_name": "Gibbs-White",
+     "out_pts": 7,
+     "in_pts": 2
+    },
+    {
+     "out": 356,
+     "in": 4,
+     "out_name": "Virgil",
+     "in_name": "Gabriel",
+     "out_pts": 0,
+     "in_pts": 2
+    }
+   ]
+  },
+  "captain": {
+   "pick": 411,
+   "name": "Haaland",
+   "actual": 6,
+   "mins": 90,
+   "projected": 6.07,
+   "best": 124,
+   "best_actual": 10,
+   "beat": 5,
+   "tied": 0,
+   "of": 6,
+   "model_pick": 411,
+   "model_actual": 6,
+   "template": 346,
+   "template_actual": 2,
+   "override": false
+  },
+  "captain_candidates": [
+   {
+    "id": 411,
+    "name": "Haaland",
+    "projected": 6.07,
+    "actual": 6,
+    "mins": 90
+   },
+   {
+    "id": 346,
+    "name": "Calvert-Lewin",
+    "projected": 4.16,
+    "actual": 2,
+    "mins": 90
+   },
+   {
+    "id": 124,
+    "name": "Groß",
+    "projected": 5.12,
+    "actual": 10,
+    "mins": 90
+   },
+   {
+    "id": 4,
+    "name": "Gabriel",
+    "projected": 4.85,
+    "actual": 2,
+    "mins": 90
+   },
+   {
+    "id": 115,
+    "name": "De Cuyper",
+    "projected": 4.84,
+    "actual": 2,
+    "mins": 90
+   },
+   {
+    "id": 480,
+    "name": "Gibbs-White",
+    "projected": 4.84,
+    "actual": 2,
+    "mins": 90
+   },
+   {
+    "id": 249,
+    "name": "Barry",
+    "projected": 4.53,
+    "actual": 2,
+    "mins": 62
+   }
+  ],
+  "hits": [
+   {
+    "id": "hit",
+    "name": "Add Rudoni for -4",
+    "hits": 4,
+    "actual": -5,
+    "best_free": 3,
+    "best_free_name": "Hill instead of Gabriel",
+    "paid": false,
+    "advised": false
+   }
+  ],
+  "free_hit": null,
+  "team": {
+   "xi_actual": 37,
+   "captain_bonus": 6,
+   "total": 43,
+   "projected": 57.5
+  },
+  "followed": {
+   "transfers_made": [
+    {
+     "out": 40,
+     "in": 480,
+     "out_name": "Rogers",
+     "in_name": "Gibbs-White"
+    }
+   ],
+   "transfers_matched": 1,
+   "transfers_recommended": 2,
+   "captain": 411,
+   "captain_name": "Haaland",
+   "captain_followed": true,
+   "chip": null,
+   "points": 48,
+   "hit": 0,
+   "rank": 169687
+  },
+  "model": {
+   "all": {
+    "n": 376,
+    "mae": 2.03,
+    "bias": -0.23,
+    "rmse": 2.96,
+    "projected": 2.22,
+    "actual": 2.45,
+    "mins_mae": 21.9
+   },
+   "regulars": {
+    "n": 158,
+    "mae": 2.77,
+    "bias": 0.07,
+    "rmse": 3.45,
+    "projected": 3.5,
+    "actual": 3.42,
+    "mins_mae": 15.7
+   },
+   "calibration": {
+    "n": 358,
+    "haul_projected": 1.3,
+    "haul_actual": 5.0,
+    "blank_projected": 70.6,
+    "blank_actual": 68.7,
+    "brier_haul": 0.049,
+    "brier_blank": 0.196
+   }
+  }
+ }
 }
