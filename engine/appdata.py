@@ -294,8 +294,8 @@ def build(gw: int | None = None, snapshot: str | None = None) -> Path:
                       "verdict": f"{rec['gain'] - alt['gain']:.1f} behind the call over six gameweeks. {nm(new)} is in "
                                  f"{peer(new)}% of teams near your rank against {peer(old)}% for {nm(old)}, so it is the "
                                  f"more differential version."})
-    singles = [evaluate([o], [i]) for o, i in zip(call_out, call_in)]
-    one = max(singles, key=lambda r: r["gain"])
+    singles = [evaluate([o], [i]) for o in call_out for i in call_in]
+    one = max(singles, key=lambda r: (r.get("affordable", True) and r.get("legal", True), r["gain"]))
     kept = next((e for e in call_out if e not in one["outs"]), None)
     if kept is None:
         pass  # a one-transfer call has no "one move only" version

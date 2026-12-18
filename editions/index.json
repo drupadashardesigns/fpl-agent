@@ -1,6 +1,15 @@
 {
- "current": 15,
+ "current": 16,
  "editions": [
+  {
+   "gw": 16,
+   "edition": 7,
+   "title": "Hill and Muharemović in, Haaland captain, Wirtz next.",
+   "published_at": "2026-12-18T03:14:31Z",
+   "file": "editions/gw16.json",
+   "data": "data/runs/gw16/app.json",
+   "graded": false
+  },
   {
    "gw": 15,
    "edition": 6,

@@ -1,0 +1,495 @@
+{
+ "gw": 16,
+ "edition": 7,
+ "deadline_utc": "2026-12-19T11:00:00Z",
+ "published_at": "2026-12-18T03:14:31Z",
+ "title": "Hill and Muharemović in, Haaland captain, Wirtz next.",
+ "status": {
+  "overall_rank": 169686,
+  "gap_top10k": 52,
+  "gap_top50k": 26,
+  "free_transfers": 2,
+  "bank": 0.4,
+  "chips_left": []
+ },
+ "call": {
+  "transfers": [
+   {
+    "out": "Virgil",
+    "out_id": 356,
+    "in": "Hill",
+    "in_id": 60,
+    "why": "Virgil is a 50% chance with a knee injury and projects 8.8 over GW16 to GW21; Hill has played every minute this season and projects 31.4."
+   },
+   {
+    "out": "Van Hecke",
+    "out_id": 112,
+    "in": "Muharemović",
+    "in_id": 334,
+    "why": "Van Hecke is a 75% chance with illness, missed GW15 and projects 12.9 over six weeks; Muharemović projects 28.8 and is in 74% of top 10k teams."
+   }
+  ],
+  "captain": "Haaland",
+  "captain_id": 411,
+  "vice": "Groß",
+  "vice_id": 124,
+  "lineup": {
+   "xi": [
+    "Raya",
+    "Hill",
+    "Silva",
+    "De Cuyper",
+    "Vuskovic",
+    "Muharemović",
+    "Groß",
+    "Gibbs-White",
+    "Szoboszlai",
+    "Haaland",
+    "Barry"
+   ],
+   "bench": [
+    "Suzuki",
+    "Palmer",
+    "Calvert-Lewin",
+    "King"
+   ]
+  },
+  "chip": null,
+  "projected_gain": 14.5,
+  "horizon": [
+   16,
+   21
+  ],
+  "bank_after": 0.6
+ },
+ "headlines": [
+  {
+   "id": "h1",
+   "kicker": "The call",
+   "tone": "decision",
+   "title": "Hill and Muharemović in for Virgil and Van Hecke",
+   "dek": "Sell the two flagged defenders on your bench for two who have started every game. The pair project 14.5 points more than no move over GW16 to GW21, with no hit and £0.6m left. Both play at home this week, Hill to Coventry and Muharemović to Fulham.",
+   "read": "r1",
+   "evidence": {
+    "src": "v0 projections and the transfer planner, GW16 run",
+    "facts": [
+     {
+      "k": "The call, GW16 to GW21",
+      "v": "+14.5 pts, no hit"
+     },
+     {
+      "k": "Hill / Virgil, 6 GWs",
+      "v": "31.4 / 8.8"
+     },
+     {
+      "k": "Muharemović / Van Hecke, 6 GWs",
+      "v": "28.8 / 12.9"
+     },
+     {
+      "k": "Virgil to Hill only, roll one",
+      "v": "+9.2, £0.9m left"
+     },
+     {
+      "k": "Mukiele instead of Muharemović",
+      "v": "+13.6"
+     },
+     {
+      "k": "Bank after",
+      "v": "£0.6m"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "Compare the plans in the planner"
+    }
+   }
+  },
+  {
+   "id": "h2",
+   "kicker": "Gameweek 15",
+   "tone": "review",
+   "title": "48 points, and the rank slid to 169,686",
+   "dek": "You scored 48 against an average of 55, and your rank fell from 70,089 to 169,686 as the Free Hit gains washed out. You sold Rogers, who scored 10, for Gibbs-White, who scored 2, and kept Palmer, who scored 7. Haaland captained for 6, doubled to 12.",
+   "read": "r2",
+   "evidence": {
+    "src": "FPL entry history and the prediction log, GW15 final",
+    "facts": [
+     {
+      "k": "Your score / average",
+      "v": "48 / 55"
+     },
+     {
+      "k": "Rank after GW14 / after GW15",
+      "v": "70,089 / 169,686"
+     },
+     {
+      "k": "Rogers sold / Gibbs-White bought",
+      "v": "10 / 2"
+     },
+     {
+      "k": "The call's eleven with its captain",
+      "v": "43"
+     },
+     {
+      "k": "Gap to top 10k / top 50k",
+      "v": "52 / 26"
+     },
+     {
+      "k": "Model miss, GW15",
+      "v": "2.0 a player, 376 players"
+     }
+    ],
+    "action": {
+     "kind": "gw9",
+     "label": "Show all 15 players"
+    }
+   }
+  },
+  {
+   "id": "h3",
+   "kicker": "Captain",
+   "tone": "decision",
+   "title": "Haaland captain at home to Hull, Groß vice",
+   "dek": "Haaland projects 6.1 at home to Hull, the highest in the squad after the call, and is captained in 86% of sampled top 10k teams. Groß is vice over Hill, who projects 0.05 more, because the model leans toward DefCon defenders and a gap that small is noise. The model gives Haaland a 17% chance of 10 or more and a 21% chance of 2 or fewer.",
+   "read": null,
+   "evidence": {
+    "src": "GW16 projections, 600 top 10k and 600 teams near your rank, GW15 picks",
+    "facts": [
+     {
+      "k": "Projected GW16: Haaland / Hill / Groß / Silva",
+      "v": "6.1 / 5.9 / 5.9 / 5.8"
+     },
+     {
+      "k": "Chance of 10+: Haaland / Groß / Hill",
+      "v": "17% / 16% / 12%"
+     },
+     {
+      "k": "Chance of 2 or fewer: Haaland / Groß / Hill",
+      "v": "21% / 18% / 10%"
+     },
+     {
+      "k": "Haaland captained in the top 10k",
+      "v": "86%"
+     },
+     {
+      "k": "Haaland, GW12 to GW15",
+      "v": "9, 8, 6, 6 points"
+     }
+    ],
+    "action": {
+     "kind": "captain",
+     "label": "Compare captains in the planner"
+    }
+   }
+  },
+  {
+   "id": "h4",
+   "kicker": "Christmas",
+   "tone": "fixtures",
+   "title": "Why both transfers go now, not on Boxing Day",
+   "dek": "Our rule is to enter the festive run with two free transfers, and the call leaves one for GW17. The edition breaks the rule because the moves it would save them for are these two: Virgil and Van Hecke are the flagged players a GW17 transfer would replace. Making both now is worth 5.2 more projected points than one, and it gives you a bench that can cover an absence.",
+   "read": "r3",
+   "evidence": {
+    "src": "Planner free-transfer rules, GW16 projections, FPL fixtures",
+    "facts": [
+     {
+      "k": "Free transfers in GW17: call / one move / roll",
+      "v": "1 / 2 / 3"
+     },
+     {
+      "k": "Gain over GW16 to GW21: call / one move",
+      "v": "+14.5 / +9.2"
+     },
+     {
+      "k": "Festive deadlines",
+      "v": "26 Dec, 29 Dec, 1 Jan"
+     },
+     {
+      "k": "Expected minutes: Virgil / Van Hecke / King",
+      "v": "32 / 43 / 0"
+     },
+     {
+      "k": "First-set chips left",
+      "v": "None"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "See the chip calendar"
+    }
+   }
+  },
+  {
+   "id": "h5",
+   "kicker": "Template",
+   "tone": "template",
+   "title": "Five at the back, and Wirtz is next week's move",
+   "dek": "After the call the model's best eleven plays five defenders and benches Palmer and Calvert-Lewin, who has a knock. Muharemović closes one template gap; Wirtz, in 75% of teams near your rank, is the biggest one left and projects 4.9 more than Palmer over six weeks. Palmer for Wirtz is the leading GW17 move.",
+   "read": "r4",
+   "evidence": {
+    "src": "GW16 projections, 600 top 10k and 600 teams near your rank, GW15 picks",
+    "facts": [
+     {
+      "k": "Owned near your rank: Jackson / Wirtz / Muharemović",
+      "v": "79% / 75% / 51%"
+     },
+     {
+      "k": "Wirtz / Palmer, 6 GWs",
+      "v": "28.9 / 24.0"
+     },
+     {
+      "k": "Palmer to Wirtz, from today's squad",
+      "v": "+3.8, frees £1.4m"
+     },
+     {
+      "k": "Projected GW16: Barry / Calvert-Lewin",
+      "v": "4.19 / 3.81"
+     },
+     {
+      "k": "Projected eleven, captain included: now / after the call",
+      "v": "60.4 / 63.6"
+     }
+    ],
+    "action": {
+     "kind": "players-own",
+     "label": "See ownership near your rank"
+    }
+   }
+  },
+  {
+   "id": "h6",
+   "kicker": "Prices",
+   "tone": "decision",
+   "title": "Move on Friday evening, before the 00:00 update",
+   "dek": "Virgil is 86% and Van Hecke 71% of the way to a fall, and Hill is 45% toward a rise. None looks likely tonight on current progress, but there is one update before Saturday's 11:00 deadline. Wait for Friday's press conferences, then confirm before midnight UK.",
+   "read": "r1",
+   "evidence": {
+    "src": "FPL price-change progress, 18 Dec 03:09 UTC",
+    "facts": [
+     {
+      "k": "Virgil, toward a fall",
+      "v": "86%"
+     },
+     {
+      "k": "Van Hecke, toward a fall",
+      "v": "71%"
+     },
+     {
+      "k": "Hill / Muharemović, toward a rise",
+      "v": "45% / 21%"
+     },
+     {
+      "k": "Bank after the call",
+      "v": "£0.6m"
+     },
+     {
+      "k": "Price updates before the deadline",
+      "v": "1, at 00:00 UK"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "Open the transfer planner"
+    }
+   }
+  }
+ ],
+ "reads": [
+  {
+   "id": "r1",
+   "title": "Why Virgil and Van Hecke go",
+   "body": "These are facts first. Virgil has a knee injury, is listed at 50% to play, and did not play in GW15. Van Hecke has an illness, is listed at 75%, and played 0 and 45 minutes in two of his last three games. King is out with an ankle injury until 16 Jan. So all three outfield players on your bench are doubtful or out.\n\nThe projection follows. The model expects 32 minutes a game from Virgil and 43 from Van Hecke, and projects them 8.8 and 12.9 over GW16 to GW21. Hill has played 90 minutes in all 15 of Bournemouth's games and projects 31.4. Muharemović has played every minute for Leeds and projects 28.8. Both scored 8 in GW15.\n\nThe two moves together project +14.5 over the six weeks, no hit, £0.6m left. They also change the eleven: the model now plays five at the back, so Hill and Muharemović start ahead of Palmer and Calvert-Lewin. The projected eleven for GW16, captain included, goes from 60.4 to 63.6.\n\nThe closest alternative buys Mukiele instead of Muharemović: +13.6. Mukiele is in almost no teams near your rank, while Muharemović is in 51% of them and 74% of the top 10k, so the call also closes a template gap. The best hit plan adds Ødegaard and Gabriel for Palmer at -4 and projects +14.4, below the call, so it fails our hit rule.\n\nTiming: one price update falls before the deadline, at 00:00 UK tonight. Virgil is 86% toward a fall and Hill 45% toward a rise; even both together leave the call affordable. Wait for Friday's press conferences, since a clean bill for Virgil is the one thing that could change this, then move before midnight. The model cannot see transfers made since the GW15 deadline, so check your squad first.",
+   "figure": {
+    "type": "bar",
+    "title": "Projected gain over GW16 to GW21, against no transfers",
+    "data": [
+     {
+      "label": "Roll both",
+      "value": 0
+     },
+     {
+      "label": "Virgil to Hill only, roll one",
+      "value": 9.2
+     },
+     {
+      "label": "Mukiele instead of Muharemović",
+      "value": 13.6
+     },
+     {
+      "label": "Add Ødegaard, Gabriel, -4",
+      "value": 14.4
+     },
+     {
+      "label": "The call",
+      "value": 14.5,
+      "highlight": true
+     }
+    ]
+   },
+   "deep": "d1"
+  },
+  {
+   "id": "r2",
+   "title": "How GW15 went",
+   "body": "These are facts from FPL and the prediction log. GW15 is final.\n\nYou scored 48 against an average of 55, and your rank moved from 70,089 to 169,686. Most of the GW14 Free Hit gain went with it. You are on 950 points: 52 behind the top 10k cutoff of 1,002, 26 behind the top 50k at 976 and 12 behind the top 100k at 962. A week ago the gaps were 32 and 7.\n\nThe edition's call was Palmer and Virgil out, Gibbs-White and Gabriel in. You made one transfer, Rogers for Gibbs-White. Rogers scored 10 and Gibbs-White 2, so that move cost 8 on the week. Keeping Palmer helped: he scored 7, against 2 for Gibbs-White. Virgil did not play and Gabriel scored 2. Over GW15 the call netted -3 against +3.2 projected.\n\nHaaland captained for 6, doubled to 12. Groß scored 10 and was the best of seven captain candidates. The call's eleven with its captain would have scored 43, so your team beat it by 5. Suzuki's 6 sat on the bench.\n\nThe model missed by 2.0 points a player across 376 players and was too low by 0.2 on balance. Over six scored weeks it misses by 1.95 a player, and it still gives hauls of 10 or more a 1.4% chance on average against 4.2% that happen.\n\nTwo things for reading the grades. First, the prediction log scores the call as advised, not the moves you made, and you have made the full call in none of the last three weeks. Over six scored weeks the advised transfers have netted -11 points against +80.3 projected over the weeks played so far, and they beat 5 of the 20 alternatives they were weighed against. That record is the main reason the data room now treats the planner's gains as a ranking, not a forecast. Second, captaincy has been steadier: Haaland has worn the armband in all six scored weeks, and the pick beat the top 10k's most-captained player twice and tied it four times.",
+   "figure": null,
+   "deep": null
+  },
+  {
+   "id": "r3",
+   "title": "Breaking the festive rule, on purpose",
+   "body": "The risk framework says to go into the festive run with two free transfers. The run is GW17 to GW19, with deadlines on 26 Dec at 11:00, 29 Dec at 18:00 and 1 Jan at 18:30 UK. Three deadlines in seven days is when late injuries and rotation pile up, and the v0 model has no rotation model.\n\nThe options are plain. The call uses both transfers, leaving one for GW17. Selling Virgil for Hill alone keeps two for GW17 and projects +9.2, 5.2 behind the call. Rolling both gives three for GW17 and gives up the whole 14.5.\n\nThe edition overrides the rule because the transfers it protects would be spent on these same two players: the second move does the GW17 job a week early and banks 5.2 projected points, more than twice our 2-point save threshold. It also fixes the problem the rule exists for. Today your bench has no outfield player the model expects to play an hour. After the call it has Palmer, who expects 88 minutes, and Calvert-Lewin, who expects 66, so one absence on Boxing Day is covered without a transfer.\n\nThe two players bought also carry the run. Hill goes to Tottenham and Palace, then hosts Aston Villa, projecting 4.8, 5.1 and 5.3 across GW17 to GW19. Muharemović goes to Aston Villa and Hull, then hosts Everton: 4.4, 4.9 and 5.3. Neither has missed a minute this season, which matters most in the weeks the model reads least well.\n\nThat leaves one free transfer for GW17. The leading use is Palmer for Wirtz (see the template story). King, out until 16 Jan, is the other candidate, but he only blocks a bench place. If a starter is ruled out before 26 Dec, cover him first. All four first-set chips are used, and the second set opens after the GW19 deadline, so the festive run is played on transfers and bench alone.",
+   "figure": {
+    "type": "table",
+    "title": "Free transfers through Christmas under each plan",
+    "data": {
+     "columns": [
+      "Plan",
+      "GW16 gain, 6 GWs",
+      "FT in GW17",
+      "Outfield bench expecting 60+ min"
+     ],
+     "rows": [
+      [
+       "The call",
+       "+14.5",
+       "1",
+       "2"
+      ],
+      [
+       "Virgil to Hill only",
+       "+9.2",
+       "2",
+       "1"
+      ],
+      [
+       "Roll both",
+       "0",
+       "3",
+       "0"
+      ]
+     ]
+    }
+   },
+   "deep": "d1"
+  },
+  {
+   "id": "r4",
+   "title": "Five at the back, and the gaps that are left",
+   "body": "After the call the model's best eleven for GW16 is 5-3-2: Hill, Silva, De Cuyper, Vuskovic and Muharemović, with Groß, Gibbs-White and Szoboszlai in midfield and Haaland and Barry up front. Palmer, at home to Aston Villa, projects 4.01 and Szoboszlai 4.26, so Palmer drops. Calvert-Lewin has a knock, is listed at 75%, and projects 3.81 against 4.19 for Barry.\n\nLast week the edition started Calvert-Lewin over a 0.14 gap because the field owned him. This week the case is weaker: he is in 45% of teams near your rank, under the framework's 60% template line, and the knock cuts his expected minutes to 66. So the model's bench stands.\n\nThe model leans toward DefCon defenders, which is worth naming with five at the back. Hill gets 1.56 of his 5.94 this week from defensive contributions and Muharemović 1.32 of 5.14. The prediction log says the lean is small so far: across six scored weeks the model is too high on defenders by 0.04 a player, against too low on midfielders by 0.39 and forwards by 0.72.\n\nTemplate gaps, from 600 teams near your rank sampled at the GW15 deadline: Jackson is in 79% and Wirtz in 75%, and you own neither. Wirtz projects 28.9 over GW16 to GW21 against 24.0 for Palmer, and costs £8.1m against Palmer's £9.5m selling price. By the template rule he should replace Palmer: Palmer would need to project 2 points more over six weeks to justify skipping him, and he projects 4.9 fewer. Jackson projects 26.4, 0.9 behind Barry's 27.3, which also falls inside the template rule, but he costs £7.1m against Barry's £5.6m selling price and the bank cannot reach that this week. He scored 20 in GW15, which is a fact, and the model does not expect a repeat. Rogers, sold in GW15, is in 48% of teams near your rank and projects 26.7 over the six weeks, so buying him back does not earn a transfer either.",
+   "figure": {
+    "type": "table",
+    "title": "Template gaps near your rank, with projections over GW16 to GW21",
+    "data": {
+     "columns": [
+      "Player",
+      "Top 10k",
+      "Near your rank",
+      "Projected, 6 GWs",
+      "You own"
+     ],
+     "rows": [
+      [
+       "Haaland",
+       "98%",
+       "97%",
+       "33.6",
+       "Yes"
+      ],
+      [
+       "Groß",
+       "88%",
+       "80%",
+       "30.6",
+       "Yes"
+      ],
+      [
+       "Jackson",
+       "84%",
+       "79%",
+       "26.4",
+       "No"
+      ],
+      [
+       "De Cuyper",
+       "76%",
+       "83%",
+       "27.1",
+       "Yes"
+      ],
+      [
+       "Wirtz",
+       "80%",
+       "75%",
+       "28.9",
+       "No"
+      ],
+      [
+       "Muharemović",
+       "74%",
+       "51%",
+       "28.8",
+       "In the call"
+      ],
+      [
+       "Tavernier",
+       "71%",
+       "63%",
+       "26.7",
+       "No"
+      ],
+      [
+       "Calvert-Lewin",
+       "60%",
+       "45%",
+       "21.3",
+       "Yes"
+      ]
+     ]
+    }
+   },
+   "deep": null
+  }
+ ],
+ "data_room": [
+  {
+   "id": "d1",
+   "title": "Two transfers before Christmas, weighed in full",
+   "body": "## Method\n\nThe planner scores a squad by the best eleven it can field each week from GW16 to GW21, with the captain counted twice, bench points at 10% and each later week weighted 8% less. A plan's gain is that score minus the score of making no transfers, minus 4 for each transfer beyond your two free ones. It searched every one and two transfer plan against the best projected players in each position, then extended the strongest with a third. Only legal squads count: three per club, within your £0.4m bank and your selling prices.\n\nThis run also fixed the planner's \"one move only\" option, which had paired Van Hecke with Hill even though that swap is £0.4m short. It now takes the best affordable single move from the call, Virgil for Hill.\n\n## The numbers\n\n| Plan | Gain, 6 GWs | Hit | Bank after | FT in GW17 |\n|---|---|---|---|---|\n| Virgil, Van Hecke → Hill, Muharemović (the call) | +14.5 | 0 | £0.6m | 1 |\n| Virgil, Palmer, Van Hecke → Hill, Ødegaard, Gabriel | +14.4 | -4 | £0.5m | 1 |\n| Virgil, Palmer, King → Hill, Wirtz, Ødegaard | +14.1 | -4 | £0.8m | 1 |\n| Virgil, Van Hecke → Hill, Mukiele | +13.6 | 0 | £0.7m | 1 |\n| Virgil, Palmer → Hill, Wirtz | +13.1 | 0 | £2.3m | 1 |\n| Virgil → Hill, roll one | +9.2 | 0 | £0.9m | 2 |\n| Virgil → Gabriel, roll one | +8.3 | 0 | short by £1.5m | 2 |\n| Roll both | 0 | 0 | £0.4m | 3 |\n\nGains are after any hit. Every plan in the top twelve buys Hill and sells Virgil. They differ in whether the second free transfer goes on Van Hecke or Palmer.\n\n## The players, projected\n\n| Player | Exp. minutes | GW16 | GW16 to GW21 | Chance of 10+ GW16 | Owned near your rank |\n|---|---|---|---|---|---|\n| Hill | 90 | 5.9 | 31.4 | 12% | 16% |\n| Muharemović | 90 | 5.1 | 28.8 | 7% | 51% |\n| Mukiele | 86 | 5.2 | 27.7 | 9% | 0% |\n| Van Hecke | 43 | 2.0 | 12.9 | 1% | 53% |\n| Virgil | 32 | 1.5 | 8.8 | 0% | 6% |\n\n## Van Hecke or Palmer for the second move\n\nSelling Palmer for Wirtz alongside Hill projects +13.1, 1.4 behind the call, and leaves £2.3m. The call wins on projection and fixes the bench this week. Palmer for Wirtz stays the best single move for GW17: from today's squad it projects +3.8 and frees £1.4m, which also brings Jackson closer.\n\n## Why not a hit\n\nOur rule takes a -4 only when it beats the best free plan by 2 or more over the horizon and clears 6 over four gameweeks. The best hit plan projects +14.4, 0.1 below the call, so it fails the first test.\n\n## How confident we are\n\nConfident in selling Virgil: a 50% knee flag, a missed game and the lowest projection in the squad all point the same way. Fairly confident in the second move: Van Hecke's 43 expected minutes is a model estimate, and the model's minutes miss is 22 a player over six scored weeks. Less confident in the size of the gain. Over six scored weeks the edition's transfers have netted -11 points against +80.3 projected over the weeks played so far, so read +14.5 as a ranking of plans, not a forecast of points.",
+   "figures": []
+  }
+ ],
+ "alerts": [
+  {
+   "kind": "price",
+   "player_id": 356,
+   "text": "Virgil is 86% of the way to a fall. You sell him in the call; a fall tonight would cut his selling price by up to £0.1m and the call still fits."
+  },
+  {
+   "kind": "price",
+   "player_id": 112,
+   "text": "Van Hecke is 71% of the way to a fall. You sell him in the call; a fall is unlikely tonight on current progress."
+  },
+  {
+   "kind": "price",
+   "player_id": 268,
+   "text": "King is 90% of the way to a fall. He is injured until 16 Jan and you keep him this week; a fall would cost at most £0.1m of selling price."
+  },
+  {
+   "kind": "price",
+   "player_id": 60,
+   "text": "Hill is 45% of the way to a rise. You buy him in the call; a rise tonight would leave £0.5m in the bank."
+  },
+  {
+   "kind": "price",
+   "player_id": 334,
+   "text": "Muharemović is 21% of the way to a rise. You buy him in the call; a rise is unlikely tonight."
+  },
+  {
+   "kind": "price",
+   "player_id": 166,
+   "text": "Jackson is 46% of the way to a fall. He is a template gap you cannot afford this week, so no action needed."
+  }
+ ],
+ "grading": null
+}
