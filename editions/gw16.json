@@ -493,15 +493,15 @@
  ],
  "grading": {
   "gw": 16,
-  "scored_at": "2026-12-22T08:00:05+00:00",
-  "final": false,
+  "scored_at": "2026-12-23T07:54:04+00:00",
+  "final": true,
   "summary": "Call +8 against +7.6 projected, captain Haaland 13, model off by 1.9 a player.",
   "lines": [
    "The call netted +8 points over GW16 against +7.6 projected (Hill 5 for Virgil 0, Muharemović 6 for Van Hecke 3). It beat 3 of 4 alternatives.",
    "Captain Haaland scored 13, 2nd of 6 candidates; De Cuyper was best with 14.",
    "The hit option (Add Ødegaard, Gabriel for -4) would have netted +2 against +9 for the best free plan, so skipping it was right.",
    "Projections missed by 1.9 points a player on average across 379 players (too low by 0.2 on balance).",
-   "You scored 84; the call's eleven with its captain would have scored 83."
+   "You scored 84, against an average of 68; the call's eleven with its captain would have scored 83."
   ],
   "call": {
    "actual": 8,
@@ -625,7 +625,7 @@
    "chip": null,
    "points": 84,
    "hit": 0,
-   "rank": 195411
+   "rank": 204653
   },
   "model": {
    "all": {
