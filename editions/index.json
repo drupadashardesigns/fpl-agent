@@ -1,6 +1,14 @@
 {
- "current": 16,
+ "current": 17,
  "editions": [
+  {
+   "gw": 17,
+   "edition": 8,
+   "title": "Wirtz and Hill in, Haaland captain, two transfers kept for GW18.",
+   "published_at": "2026-12-25T03:15:00Z",
+   "file": "editions/gw17.json",
+   "data": "data/runs/gw17/app.json"
+  },
   {
    "gw": 16,
    "edition": 7,

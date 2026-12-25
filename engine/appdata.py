@@ -277,6 +277,13 @@ def build(gw: int | None = None, snapshot: str | None = None) -> Path:
         call_verdict = "Best plan that costs no hit."
     plans = [{"id": "call", "name": "The call", **{k: rec[k] for k in ("gain", "hits", "bank_after")},
               "outs": call_out, "ins": call_in, "verdict": call_verdict}]
+    # When the edition overrides the model's best free plan, keep that plan on the list so it is shown and graded.
+    if rec.get("override") and not rec["hits"] and best_free and best_free["gain"] > rec["gain"] and \
+            (set(best_free["outs"]), set(best_free["ins"])) != (set(call_out), set(call_in)):
+        plans[0]["verdict"] = "The edition's pick. It projects less than the model's plan below, for the reason given there."
+        plans.append({"id": "model", "name": "The model's plan", **{k: best_free[k] for k in ("outs", "ins", "gain", "hits", "bank_after")},
+                      "verdict": f"{best_free['gain'] - rec['gain']:+.1f} against the call over six gameweeks. "
+                                 f"The edition skips it: {rec['override']}"})
     hit = None if rec["hits"] else max((o for o in opts if o["hits"] > 0), key=lambda o: o["gain"], default=None)
     if hit:
         extra = [e for e in hit["ins"] if e not in call_in]
@@ -489,7 +496,9 @@ def build(gw: int | None = None, snapshot: str | None = None) -> Path:
         "last_gw": facts["last_gw"],
         "alerts": alerts,
         "events": events,
-        "chip_plan": CHIP_PLAN,
+        # Drop the first-set Free Hit window once that chip is played (GW14 this season).
+        "chip_plan": {**CHIP_PLAN, "chips": [c for c in CHIP_PLAN["chips"] if not (
+            c["id"] == "fh1" and any(u["name"] == "freehit" and u["gw"] <= 19 for u in facts["state"]["chips_used"]))]},
         "players": players,
     }
     out = run / "app.json"
