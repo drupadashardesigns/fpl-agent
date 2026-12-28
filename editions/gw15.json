@@ -457,28 +457,29 @@
  ],
  "grading": {
   "gw": 15,
-  "scored_at": "2026-12-27T07:49:13+00:00",
+  "scored_at": "2026-12-28T03:13:57+00:00",
   "final": true,
-  "summary": "Call +1 against +6.6 projected, captain Haaland 6, model off by 2.0 a player.",
+  "summary": "Call -1 against +10.0 projected, captain Haaland 6, model off by 2.0 a player.",
   "lines": [
-   "The call netted +1 points over GW15 to GW16 against +6.6 projected (Gibbs-White 4 for Palmer 8, Gabriel 5 for Virgil 0). It beat 1 of 4 alternatives and tied 1.",
+   "The call netted -1 points over GW15 to GW17 against +10.0 projected (Gibbs-White 6 for Palmer 14, Gabriel 7 for Virgil 0). It beat 0 of 4 alternatives and tied 1.",
    "Captain Haaland scored 6, 2nd of 7 candidates; Groß was best with 10.",
-   "The hit option (Add Rudoni for -4) would have netted +1 against +9 for the best free plan, so skipping it was right.",
+   "The hit option (Add Rudoni for -4) would have netted -1 against +9 for the best free plan, so skipping it was right.",
    "Projections missed by 2.0 points a player on average across 376 players (too low by 0.2 on balance).",
    "You scored 48, against an average of 55; the call's eleven with its captain would have scored 43."
   ],
   "call": {
-   "actual": 1,
-   "projected": 6.6,
+   "actual": -1,
+   "projected": 10.0,
    "gws": [
     15,
-    16
+    16,
+    17
    ],
    "horizon": [
     15,
     20
    ],
-   "beat": 1,
+   "beat": 0,
    "tied": 1,
    "of": 4,
    "transfers": [
@@ -487,8 +488,8 @@
      "in": 480,
      "out_name": "Palmer",
      "in_name": "Gibbs-White",
-     "out_pts": 8,
-     "in_pts": 4
+     "out_pts": 14,
+     "in_pts": 6
     },
     {
      "out": 356,
@@ -496,7 +497,7 @@
      "out_name": "Virgil",
      "in_name": "Gabriel",
      "out_pts": 0,
-     "in_pts": 5
+     "in_pts": 7
     }
    ]
   },
@@ -573,7 +574,7 @@
     "id": "hit",
     "name": "Add Rudoni for -4",
     "hits": 4,
-    "actual": 1,
+    "actual": -1,
     "best_free": 9,
     "best_free_name": "Hill instead of Gabriel",
     "paid": false,

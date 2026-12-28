@@ -493,27 +493,28 @@
  ],
  "grading": {
   "gw": 16,
-  "scored_at": "2026-12-27T07:49:13+00:00",
+  "scored_at": "2026-12-28T03:13:57+00:00",
   "final": true,
-  "summary": "Call +8 against +7.6 projected, captain Haaland 13, model off by 1.9 a player.",
+  "summary": "Call +4 against +13.1 projected, captain Haaland 13, model off by 1.9 a player.",
   "lines": [
-   "The call netted +8 points over GW16 against +7.6 projected (Hill 5 for Virgil 0, Muharemović 6 for Van Hecke 3). It beat 3 of 4 alternatives.",
+   "The call netted +4 points over GW16 to GW17 against +13.1 projected (Hill 9 for Virgil 0, Muharemović 7 for Van Hecke 12). It beat 2 of 4 alternatives.",
    "Captain Haaland scored 13, 2nd of 6 candidates; De Cuyper was best with 14.",
-   "The hit option (Add Ødegaard, Gabriel for -4) would have netted +2 against +9 for the best free plan, so skipping it was right.",
+   "The hit option (Add Ødegaard, Gabriel for -4) would have netted -1 against +10 for the best free plan, so skipping it was right.",
    "Projections missed by 1.9 points a player on average across 379 players (too low by 0.2 on balance).",
    "You scored 84, against an average of 68; the call's eleven with its captain would have scored 83."
   ],
   "call": {
-   "actual": 8,
-   "projected": 7.6,
+   "actual": 4,
+   "projected": 13.1,
    "gws": [
-    16
+    16,
+    17
    ],
    "horizon": [
     16,
     21
    ],
-   "beat": 3,
+   "beat": 2,
    "tied": 0,
    "of": 4,
    "transfers": [
@@ -523,15 +524,15 @@
      "out_name": "Virgil",
      "in_name": "Hill",
      "out_pts": 0,
-     "in_pts": 5
+     "in_pts": 9
     },
     {
      "out": 112,
      "in": 334,
      "out_name": "Van Hecke",
      "in_name": "Muharemović",
-     "out_pts": 3,
-     "in_pts": 6
+     "out_pts": 12,
+     "in_pts": 7
     }
    ]
   },
@@ -601,8 +602,8 @@
     "id": "hit",
     "name": "Add Ødegaard, Gabriel for -4",
     "hits": 4,
-    "actual": 2,
-    "best_free": 9,
+    "actual": -1,
+    "best_free": 10,
     "best_free_name": "Mukiele instead of Muharemović",
     "paid": false,
     "advised": false
