@@ -420,14 +420,14 @@
  ],
  "grading": {
   "gw": 17,
-  "scored_at": "2026-12-28T08:53:00+00:00",
-  "final": false,
+  "scored_at": "2026-12-29T08:51:33+00:00",
+  "final": true,
   "summary": "Call -1 against +5.6 projected, captain Haaland 12, model off by 1.8 a player.",
   "lines": [
    "The call netted -1 points over GW17 against +5.6 projected (Wirtz 1 for Palmer 6, Hill 4 for Virgil 0). It beat 0 of 3 alternatives.",
    "Captain Haaland scored 12, 1st of 6 candidates.",
    "Projections missed by 1.8 points a player on average across 368 players (too low by 0.3 on balance).",
-   "You scored 71; the call's eleven with its captain would have scored 60."
+   "You scored 71, against an average of 60; the call's eleven with its captain would have scored 60."
   ],
   "call": {
    "actual": -1,
@@ -540,7 +540,7 @@
    "chip": null,
    "points": 71,
    "hit": 0,
-   "rank": 175714
+   "rank": 179407
   },
   "model": {
    "all": {
