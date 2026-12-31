@@ -1,13 +1,23 @@
 {
- "current": 18,
+ "current": 19,
  "editions": [
+  {
+   "gw": 19,
+   "edition": 10,
+   "title": "Ødegaard, Isak and McGinn in, Haaland captain, buy after midnight.",
+   "published_at": "2026-12-31T03:30:00Z",
+   "file": "editions/gw19.json",
+   "data": "data/runs/gw19/app.json"
+  },
   {
    "gw": 18,
    "edition": 9,
    "title": "Tavernier, Hill and Ødegaard in, Haaland captain, two transfers kept for 1 Jan.",
    "published_at": "2026-12-28T03:30:00Z",
    "file": "editions/gw18.json",
-   "data": "data/runs/gw18/app.json"
+   "data": "data/runs/gw18/app.json",
+   "graded": true,
+   "grade_summary": "Call +2 against +10.9 projected, captain Haaland 2, model off by 2.0 a player."
   },
   {
    "gw": 17,
@@ -17,7 +27,7 @@
    "file": "editions/gw17.json",
    "data": "data/runs/gw17/app.json",
    "graded": true,
-   "grade_summary": "Call -1 against +5.6 projected, captain Haaland 12, model off by 1.8 a player."
+   "grade_summary": "Call +12 against +11.3 projected, captain Haaland 12, model off by 1.8 a player."
   },
   {
    "gw": 16,
@@ -27,7 +37,7 @@
    "file": "editions/gw16.json",
    "data": "data/runs/gw16/app.json",
    "graded": true,
-   "grade_summary": "Call +4 against +13.1 projected, captain Haaland 13, model off by 1.9 a player."
+   "grade_summary": "Call +8 against +19.5 projected, captain Haaland 13, model off by 1.9 a player."
   },
   {
    "gw": 15,
@@ -37,7 +47,7 @@
    "file": "editions/gw15.json",
    "data": "data/runs/gw15/app.json",
    "graded": true,
-   "grade_summary": "Call -1 against +10.0 projected, captain Haaland 6, model off by 2.0 a player."
+   "grade_summary": "Call +7 against +12.8 projected, captain Haaland 6, model off by 2.0 a player."
   },
   {
    "gw": 14,
@@ -47,7 +57,7 @@
    "file": "editions/gw14.json",
    "data": "data/runs/gw14/app.json",
    "graded": true,
-   "grade_summary": "Call -19 against +10.7 projected, captain Haaland 6, model off by 2.0 a player."
+   "grade_summary": "Call -17 against +13.1 projected, captain Haaland 6, model off by 2.0 a player."
   },
   {
    "gw": 13,
@@ -57,7 +67,7 @@
    "file": "editions/gw13.json",
    "data": "data/runs/gw13/app.json",
    "graded": true,
-   "grade_summary": "Call -15 against +21.1 projected, captain Haaland 8, model off by 1.8 a player."
+   "grade_summary": "Call -29 against +26.0 projected, captain Haaland 8, model off by 1.8 a player."
   },
   {
    "gw": 12,

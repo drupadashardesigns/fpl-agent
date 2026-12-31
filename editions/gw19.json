@@ -1,0 +1,473 @@
+{
+ "gw": 19,
+ "edition": 10,
+ "title": "Ødegaard, Isak and McGinn in, Haaland captain, buy after midnight.",
+ "deadline_utc": "2027-01-01T18:30:00Z",
+ "published_at": "2026-12-31T03:30:00Z",
+ "status": {
+  "overall_rank": 329648,
+  "gap_top10k": 82,
+  "gap_top50k": 52,
+  "free_transfers": 4,
+  "bank": 1.3,
+  "chips_left": []
+ },
+ "call": {
+  "transfers": [
+   {
+    "out": "Palmer",
+    "out_id": 154,
+    "in": "Ødegaard",
+    "in_id": 15,
+    "why": "Palmer expects 76 minutes a game and projects 21.3 over GW19 to GW24; Ødegaard has started all 18 of Arsenal's games and projects 29.2."
+   },
+   {
+    "out": "Barry",
+    "out_id": 249,
+    "in": "Isak",
+    "in_id": 379,
+    "why": "Barry played 11 minutes in GW18 and expects 64 a game; Isak expects 82 and projects 31.0 over six weeks against 22.0."
+   },
+   {
+    "out": "King",
+    "out_id": 268,
+    "in": "McGinn",
+    "in_id": 45,
+    "why": "King is out with an ankle injury until 16 Jan; McGinn has started 16 games and projects 26.9 over six weeks."
+   }
+  ],
+  "captain": "Haaland",
+  "captain_id": 411,
+  "vice": "Gibbs-White",
+  "vice_id": 480,
+  "lineup": {
+   "xi": [
+    "Raya",
+    "Silva",
+    "Muharemović",
+    "De Cuyper",
+    "Gibbs-White",
+    "Groß",
+    "Ødegaard",
+    "Szoboszlai",
+    "Isak",
+    "Haaland",
+    "Calvert-Lewin"
+   ],
+   "bench": [
+    "Vuskovic",
+    "McGinn",
+    "Suzuki",
+    "Van Hecke"
+   ]
+  },
+  "chip": null,
+  "projected_gain": 12.3,
+  "horizon": [
+   19,
+   24
+  ],
+  "bank_after": 0.1
+ },
+ "headlines": [
+  {
+   "id": "h1",
+   "kicker": "The call",
+   "tone": "decision",
+   "title": "Ødegaard, Isak and McGinn in, three out",
+   "dek": "Use three of your four free transfers: Palmer, Barry and King out. The three moves project 12.3 points more than no move over GW19 to GW24, with no hit and £0.1m left. You go into GW20 with two free transfers.",
+   "read": "r1",
+   "evidence": {
+    "src": "v0 projections and the transfer planner, GW19 run, 31 Dec",
+    "facts": [
+     {
+      "k": "The call, GW19 to GW24",
+      "v": "+12.3 pts, no hit"
+     },
+     {
+      "k": "Ødegaard / Palmer, 6 GWs",
+      "v": "29.2 / 21.3"
+     },
+     {
+      "k": "Isak / Barry, 6 GWs",
+      "v": "31.0 / 22.0"
+     },
+     {
+      "k": "McGinn / King, 6 GWs",
+      "v": "26.9 / 0"
+     },
+     {
+      "k": "Free transfers in GW20 after the call",
+      "v": "2"
+     },
+     {
+      "k": "Bank after",
+      "v": "£0.1m, or £0.2m if Isak falls tonight"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "Compare the plans in the planner"
+    }
+   }
+  },
+  {
+   "id": "h2",
+   "kicker": "Gameweek 18",
+   "tone": "review",
+   "title": "53 points, 8 more than the call's eleven",
+   "dek": "You scored 53 against an average of 54, and your rank moved from 175,714 to 329,648. Your one move, Virgil to Muharemović, scored 6, while the call's three buys scored 5 between them. Haaland captained for 2, and Silva scored 9 on your bench.",
+   "read": "r2",
+   "evidence": {
+    "src": "FPL entry summary and the prediction log, GW18 provisional",
+    "facts": [
+     {
+      "k": "Your score / average / highest",
+      "v": "53 / 54 / 139"
+     },
+     {
+      "k": "Rank a week ago / now",
+      "v": "175,714 / 329,648"
+     },
+     {
+      "k": "The call's eleven with its captain",
+      "v": "45"
+     },
+     {
+      "k": "Tavernier / Hill / Ødegaard, GW18",
+      "v": "1 / 0 / 4"
+     },
+     {
+      "k": "Gap to top 10k / top 50k",
+      "v": "82 / 52"
+     },
+     {
+      "k": "Model miss, GW18",
+      "v": "2.0 a player, 373 players"
+     }
+    ],
+    "action": {
+     "kind": "gw9",
+     "label": "Show all 15 players"
+    }
+   }
+  },
+  {
+   "id": "h3",
+   "kicker": "Captain",
+   "tone": "decision",
+   "title": "Haaland captain against Spurs, Gibbs-White vice",
+   "dek": "The model's top pick is Gibbs-White at 5.8, but Haaland at 5.6 is only 0.2 behind and is captained in 70% of sampled top 10k teams. Our rule keeps the premium unless the alternative projects 1.5 or more better, and the model is known to project Haaland too low. Gibbs-White is vice, at home to Fulham.",
+   "read": null,
+   "evidence": {
+    "src": "GW19 projections, 600 top 10k teams, GW18 picks",
+    "facts": [
+     {
+      "k": "Projected GW19: Gibbs-White / Isak / Groß / Haaland",
+      "v": "5.8 / 5.7 / 5.7 / 5.6"
+     },
+     {
+      "k": "Chance of 10+: Gibbs-White / Isak / Haaland",
+      "v": "16% / 15% / 13%"
+     },
+     {
+      "k": "Haaland captained in the top 10k",
+      "v": "70%"
+     },
+     {
+      "k": "Haaland, GW15 to GW18",
+      "v": "6, 13, 12, 2 points"
+     },
+     {
+      "k": "Model bias on £10m-plus players, 9 weeks",
+      "v": "2.0 too low"
+     }
+    ],
+    "action": {
+     "kind": "captain",
+     "label": "Compare captains in the planner"
+    }
+   }
+  },
+  {
+   "id": "h4",
+   "kicker": "Prices",
+   "tone": "decision",
+   "title": "Make the moves after tonight's price update",
+   "dek": "Isak is 101% of the way to a fall and the feed flags it as likely at tonight's 00:00 UK update. Buying him after midnight likely costs £9.0m, not £9.1m, and the deadline is 18:30 UK on 1 Jan. None of the three you sell is close to a fall, so waiting costs nothing.",
+   "read": null,
+   "evidence": {
+    "src": "FPL price-change progress, 31 Dec 03:09 UTC",
+    "facts": [
+     {
+      "k": "Isak, toward a fall",
+      "v": "101%, likely tonight"
+     },
+     {
+      "k": "McGinn, toward a fall",
+      "v": "81%"
+     },
+     {
+      "k": "Palmer / Barry / King, toward a fall",
+      "v": "17% / 18% / 3%"
+     },
+     {
+      "k": "Price updates before the deadline",
+      "v": "1, at 00:00 UK"
+     },
+     {
+      "k": "Deadline",
+      "v": "1 Jan, 18:30 UK"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "Open the transfer planner"
+    }
+   }
+  },
+  {
+   "id": "h5",
+   "kicker": "Template",
+   "tone": "template",
+   "title": "Rogers stays out by the rule, Barnes is close",
+   "dek": "Rogers is in 71% of teams near your rank and Barnes in 60%, and they scored 16 and 15 in GW18. Over GW19 to GW24 they project 25.4 and 27.5, against 29.2 for Ødegaard. Ødegaard clears Rogers by more than our 2 point template margin, but beats Barnes by only 1.7, so the Barnes version is the safer choice.",
+   "read": "r3",
+   "evidence": {
+    "src": "GW19 projections, 600 teams near your rank",
+    "facts": [
+     {
+      "k": "Rogers owned near your rank / top 10k",
+      "v": "71% / 81%"
+     },
+     {
+      "k": "Barnes owned near your rank / top 10k",
+      "v": "60% / 65%"
+     },
+     {
+      "k": "Projected GW19 to GW24: Rogers / Barnes / Ødegaard",
+      "v": "25.4 / 27.5 / 29.2"
+     },
+     {
+      "k": "Rogers / Barnes, GW18",
+      "v": "16 / 15 points"
+     },
+     {
+      "k": "Template rule margin",
+      "v": "2 pts over 6 GWs"
+     }
+    ],
+    "action": {
+     "kind": "players-own",
+     "label": "See ownership near your rank"
+    }
+   }
+  },
+  {
+   "id": "h6",
+   "kicker": "Chips",
+   "tone": "chip",
+   "title": "No chip this week, the second set opens in GW20",
+   "dek": "All four first-set chips are used, the Free Hit in GW14, so nothing expires at this deadline. The second set arrives for GW20. The plan holds them for the forecast blanks and doubles from GW30, with the Wildcard around GW31.",
+   "read": null,
+   "evidence": {
+    "src": "FPL entry history and the chip plan, GW19 run",
+    "facts": [
+     {
+      "k": "First set used",
+      "v": "Bench Boost GW1, Wildcard GW3, Triple Captain GW4, Free Hit GW14"
+     },
+     {
+      "k": "Second set available",
+      "v": "From GW20"
+     },
+     {
+      "k": "Forecast blanks (projection)",
+      "v": "GW30, GW33"
+     },
+     {
+      "k": "Forecast doubles (projection)",
+      "v": "GW32, GW35 or GW36"
+     },
+     {
+      "k": "Wildcard window in the plan",
+      "v": "Around GW31"
+     }
+    ],
+    "action": {
+     "kind": "planner",
+     "label": "See the chip calendar"
+    }
+   }
+  }
+ ],
+ "reads": [
+  {
+   "id": "r1",
+   "title": "Why Palmer, Barry and King go",
+   "body": "These are facts first. King has an ankle injury and is expected back on 16 Jan. Barry has 7 goals from 10.0 expected goals, but he played 11 minutes in GW18 and has scored 2, 2, 2 and 1 across GW15 to GW18. Palmer has started 17 games and scored 7, 1, 6 and 3 in that run, with 28 minutes in GW16. Isak has 7 goals from 10.2 expected goals and has played 76 to 90 minutes in each of the last four games, though he scored 2 in each. Ødegaard has started all 18 of Arsenal's games.\n\nThe projection follows. Over GW19 to GW24 the model has Ødegaard at 29.2 against 21.3 for Palmer, Isak at 31.0 against 22.0 for Barry, and McGinn at 26.9 against nothing for King. With later weeks weighted less, the three moves project +12.3 against no transfers, with no hit and £0.1m left. Isak's number leans on his chances, not his recent points: the model expects him to keep getting shots, and Liverpool host Coventry, 17th with 40 conceded in 18, then play Crystal Palace at home in GW21.\n\nIsak is in 5% of teams near your rank. That makes him a differential: if he scores, few of your rivals gain with you. At 82 points behind the top 10k, you need some of those.\n\nThe free transfer rule holds. Using three of four leaves one, and GW20 adds another: two for the next deadline. Isak alone projects +5.7 and keeps four, but leaves Barry and an injured King in the squad for a week.\n\nThe eleven becomes Raya; Silva, Muharemović, De Cuyper; Gibbs-White, Groß, Ødegaard, Szoboszlai; Isak, Haaland, Calvert-Lewin. It projects 64.2 with Haaland captained, against 61.4 with no moves and the same captain. Vuskovic is first on the bench at 4.7, 0.3 behind De Cuyper.\n\nThe model sees your squad as it stood at the GW18 deadline, so check you have not already moved.",
+   "figure": {
+    "type": "bar",
+    "title": "Projected gain over GW19 to GW24, against no transfers",
+    "data": [
+     {
+      "label": "Roll",
+      "value": 0
+     },
+     {
+      "label": "Isak only",
+      "value": 5.7
+     },
+     {
+      "label": "Barnes instead of Ødegaard",
+      "value": 11.0
+     },
+     {
+      "label": "The call",
+      "value": 12.3,
+      "highlight": true
+     }
+    ]
+   },
+   "deep": "d1"
+  },
+  {
+   "id": "r2",
+   "title": "How GW18 went",
+   "body": "These are facts from FPL and the prediction log. GW18 is provisional until FPL's final check.\n\nYou scored 53 against an average of 54 and a highest of 139. Szoboszlai scored 11, Gibbs-White 9 and Muharemović and Calvert-Lewin 6 each. Haaland captained for 2, doubled to 4. Silva scored 9 on your bench, and your bench scored 12 in all.\n\nYour overall rank moved from 175,714 to 329,648. You are on 1,158 points: 82 behind the top 10k cutoff of 1,240, 52 behind the top 50k at 1,210 and 36 behind the top 100k at 1,194. A week ago the gaps were 56 and 29.\n\nThe call was Palmer, Virgil and King out, Tavernier, Hill and Ødegaard in. You made one move instead, Virgil to Muharemović, and it beat the call again. Tavernier scored 1 in 27 minutes and Hill 0 in 44, and Hill now has a head injury and a 75% chance of playing. Ødegaard scored 4. The call netted +2 against +10.9 projected for GW18, and its eleven with its captain would have scored 45, 8 fewer than you did.\n\nThe model missed by 2.0 points a player across 373 players and was too low by 0.3 on balance. Over nine scored weeks the advised plans have netted -14 points against +163.4 projected over the weeks played so far.",
+   "figure": null,
+   "deep": null
+  },
+  {
+   "id": "r3",
+   "title": "The template gaps you can leave open",
+   "body": "These are facts first. Rogers is in 71% of the 600 teams we sampled near your rank and 81% of the top 10k. Barnes is in 60% and 65%. In GW18 Rogers scored 16 and Barnes 15. Wirtz, last week's gap, played 90 minutes and scored 16, and is now in 57% of teams near your rank.\n\nThe projection follows. Over GW19 to GW24 Rogers projects 25.4, Barnes 27.5 and Wirtz 25.7, against 29.2 for Ødegaard and 26.9 for McGinn. Chelsea's next six include Newcastle at home and Leeds away, and the model gives Rogers a 7% chance of 10 or more this week.\n\nOur template rule says to own a player at 60% or more near your rank unless the alternative projects 2 or more better over six weeks. Ødegaard clears Rogers by 3.8 and Barnes by 1.7, so Barnes sits just inside the rule. That is why the planner's second plan swaps Barnes in for Ødegaard: it projects 1.3 less and covers a player 60% of your rivals hold.\n\nThe editorial view overrides the template rule here, because at 82 points behind the top 10k a midfielder 29% of your rivals own does more for your rank than one 60% own. If you would rather limit the downside, the Barnes version is a fair choice and costs 1.3 projected points.",
+   "figure": {
+    "type": "table",
+    "title": "Midfield options, projected GW19 to GW24",
+    "data": {
+     "columns": [
+      "Player",
+      "Exp. minutes",
+      "6 GWs",
+      "Near your rank"
+     ],
+     "rows": [
+      [
+       "Ødegaard",
+       "87",
+       "29.2",
+       "29%"
+      ],
+      [
+       "Barnes",
+       "87",
+       "27.5",
+       "60%"
+      ],
+      [
+       "McGinn",
+       "87",
+       "26.9",
+       "1%"
+      ],
+      [
+       "Wirtz",
+       "71",
+       "25.7",
+       "57%"
+      ],
+      [
+       "Rogers",
+       "90",
+       "25.4",
+       "71%"
+      ],
+      [
+       "Palmer",
+       "76",
+       "21.3",
+       "15%"
+      ]
+     ]
+    }
+   },
+   "deep": null
+  }
+ ],
+ "data_room": [
+  {
+   "id": "d1",
+   "title": "Four free transfers on 1 Jan, weighed in full",
+   "body": "## Method\n\nThe planner scores a squad by the best eleven it can field each week from GW19 to GW24, with the captain counted twice, bench points at 10% and each later week weighted 8% less. A plan's gain is that score minus the score of making no transfers, minus 4 for each transfer beyond your four free ones. It searched every one and two transfer plan against the best projected players in each position, then extended the strongest with a third. Only legal squads count: three per club, within your £1.3m bank and your selling prices.\n\n## The numbers\n\n| Plan | Gain, 6 GWs | Hit | Bank after | FT in GW20 |\n|---|---|---|---|---|\n| Palmer, Barry, King → Ødegaard, Isak, McGinn (the call) | +12.3 | 0 | £0.1m | 2 |\n| Raya, Palmer, King → Tzolakis, B.Fernandes, McGinn | +11.5 | 0 | £0.0m | 2 |\n| Palmer, Barry, Suzuki → Ødegaard, Isak, Trafford | +11.0 | 0 | £0.2m | 2 |\n| Palmer, Barry, King → Barnes, Isak, McGinn | +11.0 | 0 | £0.2m | 2 |\n| Palmer, Barry, Raya → Ødegaard, Isak, Trafford | +10.9 | 0 | £1.2m | 2 |\n| Palmer → Isak only | +5.7 | 0 | £1.7m | 4 |\n| Roll | 0 | 0 | £1.3m | 5 |\n\nGains are projections. The top five plans sit within 1.4 of each other, so the call is the best by a small margin. Palmer leaves in every one of the planner's top twelve plans, and Isak arrives in eight.\n\n## The players, projected\n\n| Player | Exp. minutes | GW19 | GW19 to GW24 | Chance of 10+ GW19 | Owned near your rank |\n|---|---|---|---|---|---|\n| Isak | 82 | 5.7 | 31.0 | 15% | 5% |\n| Ødegaard | 87 | 5.6 | 29.2 | 12% | 29% |\n| McGinn | 87 | 3.9 | 26.9 | 5% | 1% |\n| Barry | 64 | 3.1 | 22.0 | 2% | 8% |\n| Palmer | 76 | 3.8 | 21.3 | 5% | 15% |\n| King | 0 | 0 | 0 | 0% | 1% |\n\n## Price timing\n\nIsak is 101% of the way to a fall, and the feed flags it as likely tonight. Buying after the 00:00 UK update likely saves £0.1m, which lifts the bank after the call to £0.2m. McGinn is 81% toward a fall but is not flagged for tonight. The three you sell are 17% or less toward a fall, so there is no reason to move before midnight.\n\n## How confident we are\n\nMedium on the transfers, low on the size of the gain. Over nine scored weeks the advised plans have netted -14 points against +163.4 projected over the weeks played so far, and in each of the last two weeks your own smaller move beat the call. Treat the gains as a ranking, not a forecast. One of the three sales rests on an injury, not on the model: King is expected to score nothing until mid January either way. Isak is the move most exposed to the model's habit of trusting chances over recent points, since he has blanked four games running.",
+   "figures": [
+    {
+     "type": "table",
+     "title": "Plans over GW19 to GW24",
+     "data": {
+      "columns": [
+       "Plan",
+       "Gain",
+       "FT in GW20"
+      ],
+      "rows": [
+       [
+        "The call",
+        "+12.3",
+        "2"
+       ],
+       [
+        "Barnes instead of Ødegaard",
+        "+11.0",
+        "2"
+       ],
+       [
+        "Isak only",
+        "+5.7",
+        "4"
+       ],
+       [
+        "Roll",
+        "0",
+        "5"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "kind": "price",
+   "player_id": 379,
+   "text": "Isak is 101% of the way to a fall and likely drops tonight. You buy him in the call; buy after the 00:00 UK update to likely pay £0.1m less."
+  },
+  {
+   "kind": "price",
+   "player_id": 45,
+   "text": "McGinn is 81% of the way to a fall. You buy him in the call; a fall is not expected tonight."
+  },
+  {
+   "kind": "price",
+   "player_id": 368,
+   "text": "Szoboszlai is 68% of the way to a fall. You keep him in the eleven; a fall would cost at most £0.1m of selling price."
+  },
+  {
+   "kind": "price",
+   "player_id": 480,
+   "text": "Gibbs-White is 31% of the way to a fall. You keep him; no action needed."
+  },
+  {
+   "kind": "price",
+   "player_id": 366,
+   "text": "Wirtz is 66% of the way to a rise and the feed flags it as likely tonight. You do not own him and the call does not buy him."
+  },
+  {
+   "kind": "price",
+   "player_id": 40,
+   "text": "Rogers is 61% of the way to a rise and the feed flags it as likely tonight. You do not own him and the call does not buy him."
+  }
+ ],
+ "grading": null
+}

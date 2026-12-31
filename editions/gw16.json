@@ -493,22 +493,23 @@
  ],
  "grading": {
   "gw": 16,
-  "scored_at": "2026-12-30T08:42:24+00:00",
+  "scored_at": "2026-12-31T03:13:59+00:00",
   "final": true,
-  "summary": "Call +4 against +13.1 projected, captain Haaland 13, model off by 1.9 a player.",
+  "summary": "Call +8 against +19.5 projected, captain Haaland 13, model off by 1.9 a player.",
   "lines": [
-   "The call netted +4 points over GW16 to GW17 against +13.1 projected (Hill 9 for Virgil 0, Muharemović 7 for Van Hecke 12). It beat 2 of 4 alternatives.",
+   "The call netted +8 points over GW16 to GW18 against +19.5 projected (Hill 9 for Virgil 0, Muharemović 13 for Van Hecke 14). It beat 2 of 4 alternatives.",
    "Captain Haaland scored 13, 2nd of 6 candidates; De Cuyper was best with 14.",
-   "The hit option (Add Ødegaard, Gabriel for -4) would have netted -1 against +10 for the best free plan, so skipping it was right.",
+   "The hit option (Add Ødegaard, Gabriel for -4) would have netted 0 against +9 for the best free plan, so skipping it was right.",
    "Projections missed by 1.9 points a player on average across 379 players (too low by 0.2 on balance).",
    "You scored 84, against an average of 68; the call's eleven with its captain would have scored 83."
   ],
   "call": {
-   "actual": 4,
-   "projected": 13.1,
+   "actual": 8,
+   "projected": 19.5,
    "gws": [
     16,
-    17
+    17,
+    18
    ],
    "horizon": [
     16,
@@ -531,8 +532,8 @@
      "in": 334,
      "out_name": "Van Hecke",
      "in_name": "Muharemović",
-     "out_pts": 12,
-     "in_pts": 7
+     "out_pts": 14,
+     "in_pts": 13
     }
    ]
   },
@@ -602,8 +603,8 @@
     "id": "hit",
     "name": "Add Ødegaard, Gabriel for -4",
     "hits": 4,
-    "actual": -1,
-    "best_free": 10,
+    "actual": 0,
+    "best_free": 9,
     "best_free_name": "Mukiele instead of Muharemović",
     "paid": false,
     "advised": false

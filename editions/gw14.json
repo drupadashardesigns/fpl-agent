@@ -425,25 +425,26 @@
  ],
  "grading": {
   "gw": 14,
-  "scored_at": "2026-12-30T08:42:24+00:00",
+  "scored_at": "2026-12-31T03:13:59+00:00",
   "final": true,
-  "summary": "Call -19 against +10.7 projected, captain Haaland 6, model off by 2.0 a player.",
+  "summary": "Call -17 against +13.1 projected, captain Haaland 6, model off by 2.0 a player.",
   "lines": [
-   "The call netted -19 points over GW14 to GW17 against +10.7 projected (Gibbs-White 9 for Palmer 19, Hill 18 for Vuskovic 27). It beat 0 of 3 alternatives.",
+   "The call netted -17 points over GW14 to GW18 against +13.1 projected (Gibbs-White 18 for Palmer 22, Hill 18 for Vuskovic 31). It beat 0 of 3 alternatives.",
    "Captain Haaland scored 6, 3rd of 6 candidates; Calvert-Lewin was best with 13. The edition overrode the model's pick, Hill, who scored 1.",
-   "The hit option (Add Muharemović for -4) would have netted -18 against 0 for the best free plan, so skipping it was right.",
+   "The hit option (Add Muharemović for -4) would have netted -12 against 0 for the best free plan, so skipping it was right.",
    "Holding the Free Hit: its eleven scored 56 against 44 for the call's eleven (+12, projected +4.6), so waiting cost 12 points this week.",
    "Projections missed by 2.0 points a player on average across 372 players (too low by 0.2 on balance).",
    "You scored 67, against an average of 48; the call's eleven with its captain would have scored 50."
   ],
   "call": {
-   "actual": -19,
-   "projected": 10.7,
+   "actual": -17,
+   "projected": 13.1,
    "gws": [
     14,
     15,
     16,
-    17
+    17,
+    18
    ],
    "horizon": [
     14,
@@ -458,15 +459,15 @@
      "in": 480,
      "out_name": "Palmer",
      "in_name": "Gibbs-White",
-     "out_pts": 19,
-     "in_pts": 9
+     "out_pts": 22,
+     "in_pts": 18
     },
     {
      "out": 504,
      "in": 60,
      "out_name": "Vuskovic",
      "in_name": "Hill",
-     "out_pts": 27,
+     "out_pts": 31,
      "in_pts": 18
     }
    ]
@@ -537,7 +538,7 @@
     "id": "hit",
     "name": "Add Muharemović for -4",
     "hits": 4,
-    "actual": -18,
+    "actual": -12,
     "best_free": 0,
     "best_free_name": "Roll both",
     "paid": false,

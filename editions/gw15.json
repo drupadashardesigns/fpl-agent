@@ -457,30 +457,31 @@
  ],
  "grading": {
   "gw": 15,
-  "scored_at": "2026-12-30T08:42:24+00:00",
+  "scored_at": "2026-12-31T03:13:59+00:00",
   "final": true,
-  "summary": "Call -1 against +10.0 projected, captain Haaland 6, model off by 2.0 a player.",
+  "summary": "Call +7 against +12.8 projected, captain Haaland 6, model off by 2.0 a player.",
   "lines": [
-   "The call netted -1 points over GW15 to GW17 against +10.0 projected (Gibbs-White 6 for Palmer 14, Gabriel 7 for Virgil 0). It beat 0 of 4 alternatives and tied 1.",
+   "The call netted +7 points over GW15 to GW18 against +12.8 projected (Gibbs-White 15 for Palmer 17, Gabriel 9 for Virgil 0). It beat 1 of 4 alternatives.",
    "Captain Haaland scored 6, 2nd of 7 candidates; Groß was best with 10.",
-   "The hit option (Add Rudoni for -4) would have netted -1 against +9 for the best free plan, so skipping it was right.",
+   "The hit option (Add Rudoni for -4) would have netted +16 against +15 for the best free plan, so skipping it cost points.",
    "Projections missed by 2.0 points a player on average across 376 players (too low by 0.2 on balance).",
    "You scored 48, against an average of 55; the call's eleven with its captain would have scored 43."
   ],
   "call": {
-   "actual": -1,
-   "projected": 10.0,
+   "actual": 7,
+   "projected": 12.8,
    "gws": [
     15,
     16,
-    17
+    17,
+    18
    ],
    "horizon": [
     15,
     20
    ],
-   "beat": 0,
-   "tied": 1,
+   "beat": 1,
+   "tied": 0,
    "of": 4,
    "transfers": [
     {
@@ -488,8 +489,8 @@
      "in": 480,
      "out_name": "Palmer",
      "in_name": "Gibbs-White",
-     "out_pts": 14,
-     "in_pts": 6
+     "out_pts": 17,
+     "in_pts": 15
     },
     {
      "out": 356,
@@ -497,7 +498,7 @@
      "out_name": "Virgil",
      "in_name": "Gabriel",
      "out_pts": 0,
-     "in_pts": 7
+     "in_pts": 9
     }
    ]
   },
@@ -574,10 +575,10 @@
     "id": "hit",
     "name": "Add Rudoni for -4",
     "hits": 4,
-    "actual": -1,
-    "best_free": 9,
+    "actual": 16,
+    "best_free": 15,
     "best_free_name": "Hill instead of Gabriel",
-    "paid": false,
+    "paid": true,
     "advised": false
    }
   ],
