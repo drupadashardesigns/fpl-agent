@@ -1,22 +1,22 @@
 {
  "note": "FPL element id -> each source's player id, one section per source. Built from team plus normalised name (engine/idmap.py). Add reviewed pairs under that source's 'manual' (FPL id -> source id); they win over the automatic match.",
  "fotmob": {
-  "built_at": "2026-12-30T08:42:24+00:00",
+  "built_at": "2026-12-31T08:38:40+00:00",
   "season": "2026/2027",
   "match_rate": {
    "matched": 462,
-   "of": 474,
-   "pct": 97.5,
-   "by_name": 429,
-   "by_name_pct": 90.5,
+   "of": 478,
+   "pct": 96.7,
+   "by_name": 426,
+   "by_name_pct": 89.1,
    "basis": "FPL players with minutes this season",
    "by_tier": {
     "1": 383,
     "2": 10,
     "3": 20,
-    "4": 7,
-    "5": 9,
-    "6": 33
+    "4": 6,
+    "5": 7,
+    "6": 36
    }
   },
   "teams": {
